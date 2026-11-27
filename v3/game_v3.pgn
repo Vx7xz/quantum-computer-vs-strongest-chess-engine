@@ -1,0 +1,9 @@
+[Event "Quantum computer vs Stockfish (brain v3)"]
+[Site "ibm_marrakesh"]
+[Date "2026.11.27"]
+[Round "?"]
+[White "Quantum computer (ibm_marrakesh)"]
+[Black "Stockfish 19 (full strength)"]
+[Result "0-1"]
+
+1. Nf3 d5 2. d4 Nf6 3. Nc3 c5 4. dxc5 Nc6 5. Be3 e5 6. Ng5 d4 7. Bd2 dxc3 8. Bxc3 Qe7 9. Nf3 Ne4 10. e3 Nxc3 11. bxc3 Qxc5 12. Be2 Qxc3+ 13. Kf1 Be7 14. Rc1 O-O 15. Qd5 Be6 16. Qe4 f5 17. Qa4 a6 18. Rg1 b5 19. Rb1 bxa4 20. Rb6 Rab8 21. Rb1 Rxb1+ 22. Ne1 Qxe1# 0-1

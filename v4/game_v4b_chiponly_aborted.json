@@ -1,0 +1,9301 @@
+{
+ "white": "Quantum computer (ibm_marrakesh)",
+ "black": "Stockfish 19 (full strength)",
+ "backend": "ibm_marrakesh",
+ "date": "2026-11-27",
+ "brain": "v4",
+ "weights": {
+  "safe_pawn": 0.85,
+  "safe_piece": 1.0,
+  "cap1_safe": 0.6,
+  "cap1_pawn": 0.8,
+  "cap3_safe": 0.6,
+  "cap3_cheap": 0.9,
+  "cap5_safe": 0.3,
+  "cap5_cheap": 0.4,
+  "recap": 0.5,
+  "attacker": 0.2,
+  "rescue": 1.4,
+  "develop": 0.5,
+  "castle": 1.0,
+  "centre": 0.55,
+  "promo": 1.5,
+  "check": 0.25
+ },
+ "shots": 800,
+ "copies": 16,
+ "read_copies": 32,
+ "levels": [
+  32,
+  28,
+  24,
+  20,
+  16,
+  12,
+  8
+ ],
+ "stockfish_think_s": 0.5,
+ "plies": [
+  {
+   "fen_before": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "t_start": 1795736968.2214148,
+   "jobs": [
+    "dc4cb3qnj2vs73djsq9g"
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 800,
+   "copies": 16,
+   "twoq_per_move": 52.0,
+   "chosen_index": 7,
+   "joint_shot": 203,
+   "joint_shots_read": 204,
+   "agree_copies": 12,
+   "legal": [
+    {
+     "san": "Nh3",
+     "uci": "g1h3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.553203125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "uci": "g1f3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.522421875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "uci": "b1c3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5678124999999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Na3",
+     "uci": "b1a3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5194531250000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.43476562500000004,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.382265625,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f3",
+     "uci": "f2f3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.44414062499999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "ideal_p": 0.41501642854987947,
+     "fire_rate": 0.5006250000000001,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "ideal_p": 0.41501642854987947,
+     "fire_rate": 0.566171875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.40460937500000005,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.45054687499999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.366328125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.42734375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.37445312499999994,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f2f4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.4153125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "ideal_p": 0.41501642854987947,
+     "fire_rate": 0.5185937500000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "ideal_p": 0.41501642854987947,
+     "fire_rate": 0.5428125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.35742187499999994,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.447734375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.384375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 0,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "e3",
+   "uci": "e2e3",
+   "seconds": 20.4,
+   "fen_after": "rnbqkbnr/pppppppp/8/8/8/4P3/PPPP1PPP/RNBQKBNR b KQkq - 0 1"
+  },
+  {
+   "fen_before": "rnbqkbnr/pppppppp/8/8/8/4P3/PPPP1PPP/RNBQKBNR b KQkq - 0 1",
+   "t_start": 1795736988.6194785,
+   "player": "stockfish",
+   "san": "d5",
+   "uci": "d7d5",
+   "seconds": 0.51,
+   "fen_after": "rnbqkbnr/ppp1pppp/8/3p4/8/4P3/PPPP1PPP/RNBQKBNR w KQkq - 0 2"
+  },
+  {
+   "fen_before": "rnbqkbnr/ppp1pppp/8/3p4/8/4P3/PPPP1PPP/RNBQKBNR w KQkq - 0 2",
+   "t_start": 1795736989.1261125,
+   "jobs": [
+    "dc4cb9ls2omc738f5p50"
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 800,
+   "copies": 16,
+   "twoq_per_move": 52.0,
+   "chosen_index": 19,
+   "joint_shot": 186,
+   "joint_shots_read": 187,
+   "agree_copies": 12,
+   "legal": [
+    {
+     "san": "Nh3",
+     "uci": "g1h3",
+     "ideal_p": 0.06120871905481365,
+     "fire_rate": 0.3896875000000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "uci": "g1f3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5532031249999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ne2",
+     "uci": "g1e2",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5501562499999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ba6",
+     "uci": "f1a6",
+     "ideal_p": 0.06120871905481365,
+     "fire_rate": 0.394296875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bb5+",
+     "uci": "f1b5",
+     "ideal_p": 0.5891230278247461,
+     "fire_rate": 0.5878125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": true
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bc4",
+     "uci": "f1c4",
+     "ideal_p": 0.06120871905481365,
+     "fire_rate": 0.39109375,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bd3",
+     "uci": "f1d3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5453125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Be2",
+     "uci": "f1e2",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.529453125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ke2",
+     "uci": "e1e2",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.430859375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qh5",
+     "uci": "d1h5",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.39937500000000004,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qg4",
+     "uci": "d1g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.37296875000000007,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Qf3",
+     "uci": "d1f3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.3778125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qe2",
+     "uci": "d1e2",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.4542187499999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "uci": "b1c3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.529453125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Na3",
+     "uci": "b1a3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.552109375,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e3e4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.32171875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.3928125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.38351562499999997,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f3",
+     "uci": "f2f3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.39398437499999994,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "ideal_p": 0.41501642854987947,
+     "fire_rate": 0.52984375,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.4057812499999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.399296875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.398125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.35929687499999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.27148437499999994,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f2f4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.39312500000000006,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "ideal_p": 0.41501642854987947,
+     "fire_rate": 0.551484375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.21304687500000002,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.39460937499999993,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.40179687500000005,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 4,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "d3",
+   "uci": "d2d3",
+   "seconds": 22.59,
+   "fen_after": "rnbqkbnr/ppp1pppp/8/3p4/8/3PP3/PPP2PPP/RNBQKBNR b KQkq - 0 2"
+  },
+  {
+   "fen_before": "rnbqkbnr/ppp1pppp/8/3p4/8/3PP3/PPP2PPP/RNBQKBNR b KQkq - 0 2",
+   "t_start": 1795737011.7141676,
+   "player": "stockfish",
+   "san": "e5",
+   "uci": "e7e5",
+   "seconds": 0.5,
+   "fen_after": "rnbqkbnr/ppp2ppp/8/3pp3/8/3PP3/PPP2PPP/RNBQKBNR w KQkq - 0 3"
+  },
+  {
+   "fen_before": "rnbqkbnr/ppp2ppp/8/3pp3/8/3PP3/PPP2PPP/RNBQKBNR w KQkq - 0 3",
+   "t_start": 1795737012.2162538,
+   "jobs": [
+    "dc4cbfmq4uuc73a8jf6g"
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 800,
+   "copies": 16,
+   "twoq_per_move": 52.0,
+   "chosen_index": 11,
+   "joint_shot": 167,
+   "joint_shots_read": 168,
+   "agree_copies": 16,
+   "legal": [
+    {
+     "san": "Nh3",
+     "uci": "g1h3",
+     "ideal_p": 0.06120871905481365,
+     "fire_rate": 0.3633593750000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "uci": "g1f3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.53640625,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ne2",
+     "uci": "g1e2",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.52609375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Be2",
+     "uci": "f1e2",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5505468750000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ke2",
+     "uci": "e1e2",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.4245312500000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Kd2",
+     "uci": "e1d2",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.422265625,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qh5",
+     "uci": "d1h5",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.43476562500000004,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qg4",
+     "uci": "d1g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.3160156249999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Qf3",
+     "uci": "d1f3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.43117187500000004,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qe2",
+     "uci": "d1e2",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.422421875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qd2",
+     "uci": "d1d2",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.434140625,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bd2",
+     "uci": "c1d2",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5334374999999999,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "uci": "b1c3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.578359375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Na3",
+     "uci": "b1a3",
+     "ideal_p": 0.06120871905481365,
+     "fire_rate": 0.33703125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nd2",
+     "uci": "b1d2",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5665624999999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e3e4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.36171875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d3d4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.36046874999999995,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.2390625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.3774218749999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f3",
+     "uci": "f2f3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.374140625,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.41515625,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.38375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.38953125000000005,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.322578125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.303046875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f2f4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.32648437500000005,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.31898437500000004,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.30257812500000003,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.375546875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 1,
+   "matches_ideal": true,
+   "player": "quantum",
+   "san": "Bd2",
+   "uci": "c1d2",
+   "seconds": 23.56,
+   "fen_after": "rnbqkbnr/ppp2ppp/8/3pp3/8/3PP3/PPPB1PPP/RN1QKBNR b KQkq - 1 3"
+  },
+  {
+   "fen_before": "rnbqkbnr/ppp2ppp/8/3pp3/8/3PP3/PPPB1PPP/RN1QKBNR b KQkq - 1 3",
+   "t_start": 1795737035.7749174,
+   "player": "stockfish",
+   "san": "c5",
+   "uci": "c7c5",
+   "seconds": 0.5,
+   "fen_after": "rnbqkbnr/pp3ppp/8/2ppp3/8/3PP3/PPPB1PPP/RN1QKBNR w KQkq - 0 4"
+  },
+  {
+   "fen_before": "rnbqkbnr/pp3ppp/8/2ppp3/8/3PP3/PPPB1PPP/RN1QKBNR w KQkq - 0 4",
+   "t_start": 1795737036.2782264,
+   "jobs": [
+    "dc4cblanj2vs73djsqsg"
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 800,
+   "copies": 16,
+   "twoq_per_move": 52.0,
+   "chosen_index": 5,
+   "joint_shot": 11,
+   "joint_shots_read": 12,
+   "agree_copies": 8,
+   "legal": [
+    {
+     "san": "Ba5",
+     "uci": "d2a5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.38593749999999993,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bb4",
+     "uci": "d2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.31882812499999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bc3",
+     "uci": "d2c3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.46859375000000003,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bc1",
+     "uci": "d2c1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.45648437500000005,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nh3",
+     "uci": "g1h3",
+     "ideal_p": 0.06120871905481365,
+     "fire_rate": 0.31789062500000004,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "uci": "g1f3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5514843749999999,
+     "unanimous": 7,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ne2",
+     "uci": "g1e2",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5610937500000001,
+     "unanimous": 8,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Be2",
+     "uci": "f1e2",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5202343749999999,
+     "unanimous": 2,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ke2",
+     "uci": "e1e2",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.439921875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qh5",
+     "uci": "d1h5",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.41179687499999995,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qg4",
+     "uci": "d1g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.3791406250000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Qf3",
+     "uci": "d1f3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.38031250000000005,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qe2",
+     "uci": "d1e2",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.4576562500000001,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qc1",
+     "uci": "d1c1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.4189062499999999,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "uci": "b1c3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5541406249999999,
+     "unanimous": 3,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Na3",
+     "uci": "b1a3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5369531250000001,
+     "unanimous": 4,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e3e4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.42796875000000006,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d3d4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.340546875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.309296875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.39640624999999996,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f3",
+     "uci": "f2f3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.40351562500000004,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.39320312500000004,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.411875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.358984375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.265078125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.297421875,
+     "unanimous": 1,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f2f4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.411875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.2134375,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.34765625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.40062499999999995,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 5,
+   "matches_ideal": true,
+   "player": "quantum",
+   "san": "Nf3",
+   "uci": "g1f3",
+   "seconds": 22.25,
+   "fen_after": "rnbqkbnr/pp3ppp/8/2ppp3/8/3PPN2/PPPB1PPP/RN1QKB1R b KQkq - 1 4"
+  },
+  {
+   "fen_before": "rnbqkbnr/pp3ppp/8/2ppp3/8/3PPN2/PPPB1PPP/RN1QKB1R b KQkq - 1 4",
+   "t_start": 1795737058.5316186,
+   "player": "stockfish",
+   "san": "Nc6",
+   "uci": "b8c6",
+   "seconds": 0.5,
+   "fen_after": "r1bqkbnr/pp3ppp/2n5/2ppp3/8/3PPN2/PPPB1PPP/RN1QKB1R w KQkq - 2 5"
+  },
+  {
+   "fen_before": "r1bqkbnr/pp3ppp/2n5/2ppp3/8/3PPN2/PPPB1PPP/RN1QKB1R w KQkq - 2 5",
+   "t_start": 1795737059.036112,
+   "jobs": [
+    "dc4cbqts2omc738f5pmg"
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 800,
+   "copies": 16,
+   "twoq_per_move": 52.0,
+   "chosen_index": 4,
+   "joint_shot": 9,
+   "joint_shots_read": 10,
+   "agree_copies": 8,
+   "legal": [
+    {
+     "san": "Ng5",
+     "uci": "f3g5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.35875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nxe5",
+     "uci": "f3e5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.290703125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "captures",
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nh4",
+     "uci": "f3h4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.336640625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nd4",
+     "uci": "f3d4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.207265625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Ng1",
+     "uci": "f3g1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.4486718749999999,
+     "unanimous": 2,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ba5",
+     "uci": "d2a5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.30499999999999994,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bb4",
+     "uci": "d2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.32148437499999993,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bc3",
+     "uci": "d2c3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.4109375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bc1",
+     "uci": "d2c1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.42445312500000004,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rg1",
+     "uci": "h1g1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.412734375,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Be2",
+     "uci": "f1e2",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5256249999999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ke2",
+     "uci": "e1e2",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.42242187499999995,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qe2",
+     "uci": "d1e2",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.447734375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qc1",
+     "uci": "d1c1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.42226562500000003,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "uci": "b1c3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.55640625,
+     "unanimous": 4,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Na3",
+     "uci": "b1a3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.511171875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e3e4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.41070312500000006,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d3d4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.362421875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.332109375,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.36351562499999995,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.4362499999999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.41015625000000006,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.5146875,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.290234375,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.44148437500000004,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.271953125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.39726562499999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.36796875000000007,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 10,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "Ng1",
+   "uci": "f3g1",
+   "seconds": 20.45,
+   "fen_after": "r1bqkbnr/pp3ppp/2n5/2ppp3/8/3PP3/PPPB1PPP/RN1QKBNR b KQkq - 3 5"
+  },
+  {
+   "fen_before": "r1bqkbnr/pp3ppp/2n5/2ppp3/8/3PP3/PPPB1PPP/RN1QKBNR b KQkq - 3 5",
+   "t_start": 1795737079.4924333,
+   "player": "stockfish",
+   "san": "Be7",
+   "uci": "f8e7",
+   "seconds": 0.5,
+   "fen_after": "r1bqk1nr/pp2bppp/2n5/2ppp3/8/3PP3/PPPB1PPP/RN1QKBNR w KQkq - 4 6"
+  },
+  {
+   "fen_before": "r1bqk1nr/pp2bppp/2n5/2ppp3/8/3PP3/PPPB1PPP/RN1QKBNR w KQkq - 4 6",
+   "t_start": 1795737079.996379,
+   "jobs": [
+    "dc4cc0dhdvas73bpg8og"
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 800,
+   "copies": 16,
+   "twoq_per_move": 52.0,
+   "chosen_index": 12,
+   "joint_shot": 120,
+   "joint_shots_read": 121,
+   "agree_copies": 12,
+   "legal": [
+    {
+     "san": "Ba5",
+     "uci": "d2a5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.38335937500000006,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bb4",
+     "uci": "d2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.32140625000000006,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bc3",
+     "uci": "d2c3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.4576562500000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bc1",
+     "uci": "d2c1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.46031249999999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nh3",
+     "uci": "g1h3",
+     "ideal_p": 0.06120871905481365,
+     "fire_rate": 0.323046875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "uci": "g1f3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.540234375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ne2",
+     "uci": "g1e2",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.554921875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Be2",
+     "uci": "f1e2",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5263281249999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ke2",
+     "uci": "e1e2",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.43984375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qh5",
+     "uci": "d1h5",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.4109375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qg4",
+     "uci": "d1g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.37187499999999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Qf3",
+     "uci": "d1f3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.37210937499999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qe2",
+     "uci": "d1e2",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.46398437500000006,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qc1",
+     "uci": "d1c1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.404921875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "uci": "b1c3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.560546875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Na3",
+     "uci": "b1a3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.52609375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e3e4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.43195312500000005,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d3d4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.35656250000000006,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.3071875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.401328125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f3",
+     "uci": "f2f3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.39203125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.39085937499999995,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.40796874999999994,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.359609375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.265390625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.29484375,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f2f4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.4049999999999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.20984375000000002,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.325078125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.39757812499999995,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 5,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "Qe2",
+   "uci": "d1e2",
+   "seconds": 21.7,
+   "fen_after": "r1bqk1nr/pp2bppp/2n5/2ppp3/8/3PP3/PPPBQPPP/RN2KBNR b KQkq - 5 6"
+  },
+  {
+   "fen_before": "r1bqk1nr/pp2bppp/2n5/2ppp3/8/3PP3/PPPBQPPP/RN2KBNR b KQkq - 5 6",
+   "t_start": 1795737101.7030535,
+   "player": "stockfish",
+   "san": "Nf6",
+   "uci": "g8f6",
+   "seconds": 0.5,
+   "fen_after": "r1bqk2r/pp2bppp/2n2n2/2ppp3/8/3PP3/PPPBQPPP/RN2KBNR w KQkq - 6 7"
+  },
+  {
+   "fen_before": "r1bqk2r/pp2bppp/2n2n2/2ppp3/8/3PP3/PPPBQPPP/RN2KBNR w KQkq - 6 7",
+   "t_start": 1795737102.2081118,
+   "jobs": [
+    "dc4cc5mq4uuc73a8jg30"
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 800,
+   "copies": 16,
+   "twoq_per_move": 52.0,
+   "chosen_index": 12,
+   "joint_shot": 28,
+   "joint_shots_read": 29,
+   "agree_copies": 12,
+   "legal": [
+    {
+     "san": "Qh5",
+     "uci": "e2h5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.408359375,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Qg4",
+     "uci": "e2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.348203125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Qf3",
+     "uci": "e2f3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.50125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qd1",
+     "uci": "e2d1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.45171875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ba5",
+     "uci": "d2a5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.37531250000000005,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bb4",
+     "uci": "d2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.40515625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bc3",
+     "uci": "d2c3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.436875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bc1",
+     "uci": "d2c1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.426875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nh3",
+     "uci": "g1h3",
+     "ideal_p": 0.06120871905481365,
+     "fire_rate": 0.3486718750000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "uci": "g1f3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.53859375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Kd1",
+     "uci": "e1d1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.41781250000000003,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "uci": "b1c3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.543828125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Na3",
+     "uci": "b1a3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.5445312499999999,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e3e4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.376015625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d3d4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.38296874999999997,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.232734375,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.43945312500000006,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f3",
+     "uci": "f2f3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.396796875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.419609375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.422734375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.41984375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.4091406250000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.37859375000000006,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f2f4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.37453125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.35453125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.36367187500000003,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.391796875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 9,
+   "matches_ideal": true,
+   "player": "quantum",
+   "san": "Na3",
+   "uci": "b1a3",
+   "seconds": 59.3,
+   "fen_after": "r1bqk2r/pp2bppp/2n2n2/2ppp3/8/N2PP3/PPPBQPPP/R3KBNR b KQkq - 7 7"
+  },
+  {
+   "fen_before": "r1bqk2r/pp2bppp/2n2n2/2ppp3/8/N2PP3/PPPBQPPP/R3KBNR b KQkq - 7 7",
+   "t_start": 1795737161.5124445,
+   "player": "stockfish",
+   "san": "Qb6",
+   "uci": "d8b6",
+   "seconds": 0.5,
+   "fen_after": "r1b1k2r/pp2bppp/1qn2n2/2ppp3/8/N2PP3/PPPBQPPP/R3KBNR w KQkq - 8 8"
+  },
+  {
+   "fen_before": "r1b1k2r/pp2bppp/1qn2n2/2ppp3/8/N2PP3/PPPBQPPP/R3KBNR w KQkq - 8 8",
+   "t_start": 1795737162.0191135,
+   "jobs": [
+    "dc4cckuq4uuc73a8jglg"
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 800,
+   "copies": 16,
+   "twoq_per_move": 52.0,
+   "chosen_index": 17,
+   "joint_shot": 150,
+   "joint_shots_read": 151,
+   "agree_copies": 16,
+   "legal": [
+    {
+     "san": "Nb5",
+     "uci": "a3b5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.37656249999999997,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nc4",
+     "uci": "a3c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.31445312499999994,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nb1",
+     "uci": "a3b1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.44382812499999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qh5",
+     "uci": "e2h5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.40468750000000003,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Qg4",
+     "uci": "e2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.318984375,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Qf3",
+     "uci": "e2f3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.45031249999999995,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qd1",
+     "uci": "e2d1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.4400000000000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ba5",
+     "uci": "d2a5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.31078125000000006,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bb4",
+     "uci": "d2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.36570312499999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bc3",
+     "uci": "d2c3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.409921875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bc1",
+     "uci": "d2c1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.45296875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nh3",
+     "uci": "g1h3",
+     "ideal_p": 0.06120871905481365,
+     "fire_rate": 0.26515625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "uci": "g1f3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.59625,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Kd1",
+     "uci": "e1d1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.40875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rd1",
+     "uci": "a1d1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.3989062500000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rc1",
+     "uci": "a1c1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.38734375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.440546875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "O-O-O",
+     "uci": "e1c1",
+     "ideal_p": 0.7080734182735712,
+     "fire_rate": 0.6853906250000001,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": true,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square",
+      "castles"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e3e4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.34929687500000006,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d3d4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.35039062499999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.28796875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.391015625,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f3",
+     "uci": "f2f3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.396328125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.38250000000000006,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.259375,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.38578125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.41070312500000006,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f2f4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.21343749999999997,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.33390625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.286328125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    }
+   ],
+   "ideal_best_index": 17,
+   "matches_ideal": true,
+   "player": "quantum",
+   "san": "O-O-O",
+   "uci": "e1c1",
+   "seconds": 23.14,
+   "fen_after": "r1b1k2r/pp2bppp/1qn2n2/2ppp3/8/N2PP3/PPPBQPPP/2KR1BNR b kq - 9 8"
+  },
+  {
+   "fen_before": "r1b1k2r/pp2bppp/1qn2n2/2ppp3/8/N2PP3/PPPBQPPP/2KR1BNR b kq - 9 8",
+   "t_start": 1795737185.1683614,
+   "player": "stockfish",
+   "san": "O-O",
+   "uci": "e8g8",
+   "seconds": 0.5,
+   "fen_after": "r1b2rk1/pp2bppp/1qn2n2/2ppp3/8/N2PP3/PPPBQPPP/2KR1BNR w - - 10 9"
+  },
+  {
+   "fen_before": "r1b2rk1/pp2bppp/1qn2n2/2ppp3/8/N2PP3/PPPBQPPP/2KR1BNR w - - 10 9",
+   "t_start": 1795737185.674799,
+   "jobs": [
+    "dc4ccqlhdvas73bpg9q0"
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 800,
+   "copies": 16,
+   "twoq_per_move": 52.0,
+   "chosen_index": 12,
+   "joint_shot": 144,
+   "joint_shots_read": 145,
+   "agree_copies": 12,
+   "legal": [
+    {
+     "san": "Nb5",
+     "uci": "a3b5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.409140625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nc4",
+     "uci": "a3c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.304765625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nb1",
+     "uci": "a3b1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.4792187499999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qh5",
+     "uci": "e2h5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.41398437499999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Qg4",
+     "uci": "e2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.407578125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Qf3",
+     "uci": "e2f3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.45296875000000003,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qe1",
+     "uci": "e2e1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.39414062499999997,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ba5",
+     "uci": "d2a5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.29875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bb4",
+     "uci": "d2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.301015625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bc3",
+     "uci": "d2c3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.42445312499999993,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Be1",
+     "uci": "d2e1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.42640625,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nh3",
+     "uci": "g1h3",
+     "ideal_p": 0.06120871905481365,
+     "fire_rate": 0.330625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "uci": "g1f3",
+     "ideal_p": 0.4646313991661485,
+     "fire_rate": 0.535,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Re1",
+     "uci": "d1e1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.41234375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Kb1",
+     "uci": "c1b1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.44914062499999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e3e4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.283203125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d3d4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.3813281249999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.2660937500000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.39101562500000003,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f3",
+     "uci": "f2f3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.414140625,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.3940625,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.3090625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.4375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.35234375,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f2f4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.337421875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.36984375,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.29718749999999994,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    }
+   ],
+   "ideal_best_index": 12,
+   "matches_ideal": true,
+   "player": "quantum",
+   "san": "Nf3",
+   "uci": "g1f3",
+   "seconds": 21.07,
+   "fen_after": "r1b2rk1/pp2bppp/1qn2n2/2ppp3/8/N2PPN2/PPPBQPPP/2KR1B1R b - - 11 9"
+  },
+  {
+   "fen_before": "r1b2rk1/pp2bppp/1qn2n2/2ppp3/8/N2PPN2/PPPBQPPP/2KR1B1R b - - 11 9",
+   "t_start": 1795737206.754928,
+   "player": "stockfish",
+   "san": "e4",
+   "uci": "e5e4",
+   "seconds": 0.5,
+   "fen_after": "r1b2rk1/pp2bppp/1qn2n2/2pp4/4p3/N2PPN2/PPPBQPPP/2KR1B1R w - - 0 10"
+  },
+  {
+   "fen_before": "r1b2rk1/pp2bppp/1qn2n2/2pp4/4p3/N2PPN2/PPPBQPPP/2KR1B1R w - - 0 10",
+   "t_start": 1795737207.2621973,
+   "jobs": [
+    "dc4ccvthdvas73bpg9v0"
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 800,
+   "copies": 16,
+   "twoq_per_move": 52.0,
+   "chosen_index": 2,
+   "joint_shot": 178,
+   "joint_shots_read": 179,
+   "agree_copies": 16,
+   "legal": [
+    {
+     "san": "Ng5",
+     "uci": "f3g5",
+     "ideal_p": 0.8686968577706227,
+     "fire_rate": 0.668203125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Ne5",
+     "uci": "f3e5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.29281250000000003,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nh4",
+     "uci": "f3h4",
+     "ideal_p": 0.8686968577706227,
+     "fire_rate": 0.630390625,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nd4",
+     "uci": "f3d4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.35132812500000005,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Ng1",
+     "uci": "f3g1",
+     "ideal_p": 0.8686968577706227,
+     "fire_rate": 0.678671875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Ne1",
+     "uci": "f3e1",
+     "ideal_p": 0.8686968577706227,
+     "fire_rate": 0.680703125,
+     "unanimous": 2,
+     "facts": {
+      "hit": false,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nb5",
+     "uci": "a3b5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.265,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nc4",
+     "uci": "a3c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.30296875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nb1",
+     "uci": "a3b1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.4334375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qe1",
+     "uci": "e2e1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.40750000000000003,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ba5",
+     "uci": "d2a5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.325,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bb4",
+     "uci": "d2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.32851562500000003,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bc3",
+     "uci": "d2c3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.4599218750000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Be1",
+     "uci": "d2e1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.41046875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rg1",
+     "uci": "h1g1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.42968749999999994,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Re1",
+     "uci": "d1e1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.3795312500000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Kb1",
+     "uci": "c1b1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.44484375000000004,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "dxe4",
+     "uci": "d3e4",
+     "ideal_p": 0.7305363456883566,
+     "fire_rate": 0.6723437499999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": true,
+      "recap": true,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "captures",
+      "hits back where the enemy just moved",
+      "removes an attacker",
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d3d4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.3240625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.3341406249999999,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.42109374999999993,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.39671875,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.34984375000000006,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.4140625,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.376640625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.38296875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.28171875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": true,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    }
+   ],
+   "ideal_best_index": 0,
+   "matches_ideal": true,
+   "player": "quantum",
+   "san": "Nh4",
+   "uci": "f3h4",
+   "seconds": 20.68,
+   "fen_after": "r1b2rk1/pp2bppp/1qn2n2/2pp4/4p2N/N2PP3/PPPBQPPP/2KR1B1R b - - 1 10"
+  },
+  {
+   "fen_before": "r1b2rk1/pp2bppp/1qn2n2/2pp4/4p2N/N2PP3/PPPBQPPP/2KR1B1R b - - 1 10",
+   "t_start": 1795737227.9490683,
+   "player": "stockfish",
+   "san": "Be6",
+   "uci": "c8e6",
+   "seconds": 0.5,
+   "fen_after": "r4rk1/pp2bppp/1qn1bn2/2pp4/4p2N/N2PP3/PPPBQPPP/2KR1B1R w - - 2 11"
+  },
+  {
+   "fen_before": "r4rk1/pp2bppp/1qn1bn2/2pp4/4p2N/N2PP3/PPPBQPPP/2KR1B1R w - - 2 11",
+   "t_start": 1795737228.4571831,
+   "jobs": [
+    "dc4cd5ds2omc738f5ra0"
+   ],
+   "backend": "ibm_marrakesh",
+   "shots": 800,
+   "copies": 16,
+   "twoq_per_move": 52.0,
+   "chosen_index": 7,
+   "joint_shot": 105,
+   "joint_shots_read": 106,
+   "agree_copies": 8,
+   "legal": [
+    {
+     "san": "Ng6",
+     "uci": "h4g6",
+     "ideal_p": 0.0,
+     "fire_rate": 0.34710937499999994,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nf5",
+     "uci": "h4f5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.30828125,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "uci": "h4f3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.342265625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nb5",
+     "uci": "a3b5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.20960937500000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nc4",
+     "uci": "a3c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.3721093750000001,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nb1",
+     "uci": "a3b1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.422109375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qh5",
+     "uci": "e2h5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.342890625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Qg4",
+     "uci": "e2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.416328125,
+     "unanimous": 1,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Qf3",
+     "uci": "e2f3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.30179687499999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Qe1",
+     "uci": "e2e1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.430859375,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ba5",
+     "uci": "d2a5",
+     "ideal_p": 0.0,
+     "fire_rate": 0.31742187499999996,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bb4",
+     "uci": "d2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.299921875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bc3",
+     "uci": "d2c3",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.458828125,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Be1",
+     "uci": "d2e1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.43296875000000007,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rg1",
+     "uci": "h1g1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.39765625,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": true,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Re1",
+     "uci": "d1e1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.395859375,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": true,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Kb1",
+     "uci": "c1b1",
+     "ideal_p": 0.22984884706593015,
+     "fire_rate": 0.4471875,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": true,
+      "m5": true,
+      "m9": true,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": true,
+      "centre": false,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "dxe4",
+     "uci": "d3e4",
+     "ideal_p": 0.39049665645347925,
+     "fire_rate": 0.500234375,
+     "unanimous": 2,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "captures",
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d3d4",
+     "ideal_p": 0.07373773897024714,
+     "fire_rate": 0.328515625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": true,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.260546875,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.42367187500000003,
+     "unanimous": 0,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f3",
+     "uci": "f2f3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.36679687499999997,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.529609375,
+     "unanimous": 2,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "ideal_p": 0.0,
+     "fire_rate": 0.29375,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.4084375,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f2f4",
+     "ideal_p": 0.1700084270575089,
+     "fire_rate": 0.4146093749999999,
+     "unanimous": 1,
+     "facts": {
+      "hit": false,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": true,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.38890625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": false,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "ideal_p": 0.0,
+     "fire_rate": 0.2890625,
+     "unanimous": 0,
+     "facts": {
+      "hit": true,
+      "threat": true,
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "m3": false,
+      "m5": false,
+      "m9": false,
+      "attacker": false,
+      "recap": false,
+      "castle": false,
+      "home": false,
+      "centre": false,
+      "edge": false,
+      "early": false,
+      "promo": false,
+      "check": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    }
+   ],
+   "ideal_best_index": 17,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "Qg4",
+   "uci": "e2g4",
+   "seconds": 20.99,
+   "fen_after": "r4rk1/pp2bppp/1qn1bn2/2pp4/4p1QN/N2PP3/PPPB1PPP/2KR1B1R b - - 3 11"
+  },
+  {
+   "fen_before": "r4rk1/pp2bppp/1qn1bn2/2pp4/4p1QN/N2PP3/PPPB1PPP/2KR1B1R b - - 3 11",
+   "t_start": 1795737249.4558403,
+   "player": "stockfish",
+   "san": "Nxg4",
+   "uci": "f6g4",
+   "seconds": 0.5,
+   "fen_after": "r4rk1/pp2bppp/1qn1b3/2pp4/4p1nN/N2PP3/PPPB1PPP/2KR1B1R w - - 0 12"
+  }
+ ]
+}

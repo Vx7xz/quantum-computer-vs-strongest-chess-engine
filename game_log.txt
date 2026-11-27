@@ -1,0 +1,193 @@
+Quantum (ibm_fez) (white)  vs  Stockfish 1350 (black)
+
+1. quantum thinking
+    job dc49umlhdvas73bpc4e0 submitted to ibm_fez, waiting...
+    8 qubits, 20 legal moves, transpiled depth 1045, 2-qubit gates 341, valid shots 42/64
+      #0   e4       score   +0.2  p=0.071  measured   9/64  <== played
+      #1   d4       score   +0.2  p=0.071  measured   3/64
+      #2   Nh3      score   +0.0  p=0.048  measured   1/64
+      #3   Nf3      score   +0.0  p=0.048  measured   1/64
+      #4   Nc3      score   +0.0  p=0.048  measured   2/64
+      #5   Na3      score   +0.0  p=0.048  measured   1/64
+      #6   h3       score   +0.0  p=0.048  measured   2/64
+      #7   g3       score   +0.0  p=0.048  measured   0/64
+      #8   f3       score   +0.0  p=0.048  measured   6/64
+      #9   e3       score   +0.0  p=0.048  measured   4/64
+1. e4       [Quantum  (10.1s)]
+
+1... c5       [Stockfish]
+
+2. quantum thinking
+    job dc49up2nj2vs73djoph0 submitted to ibm_fez, waiting...
+    8 qubits, 30 legal moves, transpiled depth 1467, 2-qubit gates 443, valid shots 54/64
+      #0   e5       score   +0.2  p=0.051  measured  10/64
+      #1   d4       score   +0.2  p=0.051  measured   2/64
+      #2   Nh3      score   +0.0  p=0.034  measured   4/64  <== played
+      #3   Nf3      score   +0.0  p=0.034  measured   4/64
+      #4   Ne2      score   +0.0  p=0.034  measured   2/64
+      #5   Bb5      score   +0.0  p=0.034  measured   2/64
+      #6   Bc4      score   +0.0  p=0.034  measured   3/64
+      #7   Bd3      score   +0.0  p=0.034  measured   2/64
+      #8   Be2      score   +0.0  p=0.034  measured   3/64
+      #9   Ke2      score   +0.0  p=0.034  measured   3/64
+2. Nh3      [Quantum  (7.5s)]
+
+2... Nc6      [Stockfish]
+
+3. quantum thinking
+    job dc49ur6q4uuc73a8f8h0 submitted to ibm_fez, waiting...
+    8 qubits, 29 legal moves, transpiled depth 1359, 2-qubit gates 420, valid shots 38/64
+      #0   d4       score   +0.2  p=0.056  measured   6/64
+      #1   Ng5      score   +0.0  p=0.037  measured   7/64  <== played
+      #2   Nf4      score   +0.0  p=0.037  measured   0/64
+      #3   Ng1      score   +0.0  p=0.037  measured   0/64
+      #4   Rg1      score   +0.0  p=0.037  measured   2/64
+      #5   Bb5      score   +0.0  p=0.037  measured   3/64
+      #6   Bc4      score   +0.0  p=0.037  measured   0/64
+      #7   Bd3      score   +0.0  p=0.037  measured   1/64
+      #8   Be2      score   +0.0  p=0.037  measured   0/64
+      #9   Ke2      score   +0.0  p=0.037  measured   2/64
+3. Ng5      [Quantum  (8.7s)]
+
+3... e6       [Stockfish]
+
+4. quantum thinking
+    job dc49utds2omc738f1oj0 submitted to ibm_fez, waiting...
+    8 qubits, 33 legal moves, transpiled depth 1516, 2-qubit gates 439, valid shots 50/64
+      #0   d4       score   +0.2  p=0.174  measured  14/64
+      #1   Nh3      score   +0.0  p=0.116  measured   3/64
+      #2   Nf3      score   +0.0  p=0.116  measured   7/64
+      #3   Qh5      score   +0.0  p=0.116  measured   4/64
+      #4   Qg4      score   +0.0  p=0.116  measured   4/64
+      #5   d3       score   +0.0  p=0.116  measured   2/64
+      #6   h4       score   +0.0  p=0.116  measured   3/64  <== played
+      #7   f4       score   +0.0  p=0.116  measured   3/64
+      #8   Nxh7     score   -2.0  p=0.002  measured   1/64
+      #9   Nxf7     score   -2.0  p=0.002  measured   0/64
+4. h4       [Quantum  (21.4s)]
+
+4... a6       [Stockfish]
+
+5. quantum thinking
+    job dc49v2ls2omc738f1p20 submitted to ibm_fez, waiting...
+    8 qubits, 34 legal moves, transpiled depth 1295, 2-qubit gates 434, valid shots 51/64
+      #0   d4       score   +0.2  p=0.057  measured  12/64
+      #1   Nf3      score   +0.0  p=0.038  measured   0/64
+      #2   Rh3      score   +0.0  p=0.038  measured   3/64
+      #3   Rh2      score   +0.0  p=0.038  measured   2/64
+      #4   Rg1      score   +0.0  p=0.038  measured   6/64
+      #5   Bc4      score   +0.0  p=0.038  measured   0/64
+      #6   Bd3      score   +0.0  p=0.038  measured   2/64
+      #7   Be2      score   +0.0  p=0.038  measured   1/64
+      #8   Ke2      score   +0.0  p=0.038  measured   5/64
+      #9   Qh5      score   +0.0  p=0.038  measured   2/64
+      #16  f3       score   +0.0  p=0.038  measured   2/64  <== played
+5. f3       [Quantum  (7.5s)]
+
+5... h6       [Stockfish]
+
+6. quantum thinking
+    job dc49v4inj2vs73djoq60 submitted to ibm_fez, waiting...
+    8 qubits, 30 legal moves, transpiled depth 1439, 2-qubit gates 450, valid shots 44/64
+      #0   d4       score   +0.2  p=0.068  measured   6/64
+      #1   Rh3      score   +0.0  p=0.045  measured   7/64
+      #2   Rh2      score   +0.0  p=0.045  measured   2/64  <== played
+      #3   Rg1      score   +0.0  p=0.045  measured   5/64
+      #4   Bc4      score   +0.0  p=0.045  measured   3/64
+      #5   Bd3      score   +0.0  p=0.045  measured   4/64
+      #6   Be2      score   +0.0  p=0.045  measured   0/64
+      #7   Kf2      score   +0.0  p=0.045  measured   2/64
+      #8   Ke2      score   +0.0  p=0.045  measured   1/64
+      #9   Qe2      score   +0.0  p=0.045  measured   0/64
+6. Rh2      [Quantum  (7.2s)]
+
+6... hxg5     [Stockfish]
+
+7. quantum thinking
+    job dc49v6eq4uuc73a8f9bg submitted to ibm_fez, waiting...
+    8 qubits, 26 legal moves, transpiled depth 1484, 2-qubit gates 433, valid shots 49/64
+      #0   d4       score   -2.8  p=0.071  measured   8/64
+      #1   Rh3      score   -3.0  p=0.048  measured   7/64
+      #2   Rh1      score   -3.0  p=0.048  measured   2/64
+      #3   Bc4      score   -3.0  p=0.048  measured   5/64  <== played
+      #4   Bd3      score   -3.0  p=0.048  measured   1/64
+      #5   Be2      score   -3.0  p=0.048  measured   0/64
+      #6   Kf2      score   -3.0  p=0.048  measured   1/64
+      #7   Ke2      score   -3.0  p=0.048  measured   1/64
+      #8   Qe2      score   -3.0  p=0.048  measured   2/64
+      #9   Nc3      score   -3.0  p=0.048  measured   4/64
+7. Bc4      [Quantum  (7.5s)]
+
+7... Qc7      [Stockfish]
+
+8. quantum thinking
+    job dc49v8ds2omc738f1pf0 submitted to ibm_fez, waiting...
+    8 qubits, 29 legal moves, transpiled depth 1487, 2-qubit gates 418, valid shots 50/64
+      #0   Rh3      score   -3.0  p=0.404  measured  14/64
+      #1   Rh1      score   -3.0  p=0.404  measured   5/64
+      #2   e5       score   -3.8  p=0.082  measured   4/64
+      #3   f4       score   -4.0  p=0.055  measured   4/64
+      #4   g3       score   -4.0  p=0.055  measured   4/64
+      #5   hxg5     score   -7.0  p=0.000  measured   2/64  <== played
+      #6   Bd5      score   -7.8  p=0.000  measured   3/64
+      #7   d4       score   -7.8  p=0.000  measured   1/64
+      #8   Bd3      score   -8.0  p=0.000  measured   2/64
+      #9   Bb3      score   -8.0  p=0.000  measured   0/64
+8. hxg5     [Quantum  (8.0s)]
+
+8... Qg3+     [Stockfish]
+
+9. quantum thinking
+    job dc49vaeq4uuc73a8f9hg submitted to ibm_fez, waiting...
+    8 qubits, 2 legal moves, transpiled depth 634, 2-qubit gates 207, valid shots 45/64
+      #0   Ke2      score   -7.0  p=0.500  measured  27/64
+      #1   Kf1      score   -7.0  p=0.500  measured  18/64  <== played
+9. Kf1      [Quantum  (7.9s)]
+
+9... Rxh2     [Stockfish]
+
+10. quantum thinking
+    job dc49vceq4uuc73a8f9mg submitted to ibm_fez, waiting...
+    8 qubits, 23 legal moves, transpiled depth 1280, 2-qubit gates 481, valid shots 41/64
+      #0   d4       score   -6.8  p=0.312  measured  16/64  <== played
+      #1   d3       score   -7.0  p=0.209  measured   3/64
+      #2   Bd5      score   -7.8  p=0.042  measured   1/64
+      #3   Bd3      score   -8.0  p=0.028  measured   4/64
+      #4   Bb3      score   -8.0  p=0.028  measured   1/64
+      #5   Be2      score   -8.0  p=0.028  measured   0/64
+      #6   Ke2      score   -8.0  p=0.028  measured   2/64
+      #7   Kg1      score   -8.0  p=0.028  measured   3/64
+      #8   Qe2      score   -8.0  p=0.028  measured   4/64
+      #9   Qe1      score   -8.0  p=0.028  measured   1/64
+10. d4       [Quantum  (7.3s)]
+
+10... a5       [Stockfish]
+
+11. quantum thinking
+    job dc49ve5s2omc738f1q0g submitted to ibm_fez, waiting...
+    8 qubits, 29 legal moves, transpiled depth 1449, 2-qubit gates 443, valid shots 56/64
+      #0   Bd5      score   -6.8  p=0.072  measured   7/64
+      #1   e5       score   -6.8  p=0.072  measured   9/64
+      #2   d5       score   -6.8  p=0.072  measured   5/64
+      #3   Bb5      score   -7.0  p=0.049  measured   3/64
+      #4   Bb3      score   -7.0  p=0.049  measured   2/64
+      #5   Be2      score   -7.0  p=0.049  measured   5/64  <== played
+      #6   Kg1      score   -7.0  p=0.049  measured   1/64
+      #7   Qd3      score   -7.0  p=0.049  measured   3/64
+      #8   Qd2      score   -7.0  p=0.049  measured   4/64
+      #9   Be3      score   -7.0  p=0.049  measured   2/64
+11. Be2      [Quantum  (6.9s)]
+
+11... Rh1#     [Stockfish]
+
+r . b . k b n .
+. p . p . p p .
+. . n . p . . .
+p . p . . . P .
+. . . P P . . .
+. . . . . P q .
+P P P . B . P .
+R N B Q . K . r 
+
+Result: 0-1 | CHECKMATE
+PGN saved to quantum_vs_stockfish.pgn

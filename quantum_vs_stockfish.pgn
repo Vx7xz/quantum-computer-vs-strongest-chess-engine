@@ -1,0 +1,9 @@
+[Event "Quantum vs Stockfish"]
+[Site "?"]
+[Date "2026.11.27"]
+[Round "?"]
+[White "Quantum (ibm_fez)"]
+[Black "Stockfish 1350"]
+[Result "0-1"]
+
+1. e4 c5 2. Nh3 Nc6 3. Ng5 e6 4. h4 a6 5. f3 h6 6. Rh2 hxg5 7. Bc4 Qc7 8. hxg5 Qg3+ 9. Kf1 Rxh2 10. d4 a5 11. Be2 Rh1# 0-1

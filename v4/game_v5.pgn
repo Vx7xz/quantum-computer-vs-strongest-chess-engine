@@ -1,0 +1,11 @@
+[Event "Quantum computer vs Stockfish (brain v5)"]
+[Site "ibm_marrakesh"]
+[Date "2026.11.27"]
+[Round "?"]
+[White "Quantum computer (ibm_marrakesh)"]
+[Black "Stockfish 19 (skill 0, depth 1, queen odds)"]
+[Result "1-0"]
+[FEN "rnb1kbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1"]
+[SetUp "1"]
+
+1. d4 f6 2. d5 f5 3. Na3 f4 4. Bxf4 d6 5. e4 a5 6. Qh5+ g6 7. Qh4 e5 8. Bg5 h6 9. Bc1 Ne7 10. Bd3 Kd8 11. Be2 Ra6 12. Bxa6 g5 13. Qg3 Rg8 14. Bc4 Ng6 15. Bd2 a4 16. Ne2 Nh4 17. O-O b5 18. Nxb5 Nf3+ 19. gxf3 Ba6 20. Na3 g4 21. Bd3 Bxd3 22. cxd3 Kd7 23. Nc1 Rg6 24. Ne2 Bg7 25. Nc1 Bh8 26. Ne2 Na6 27. Nc1 Bf6 28. Ne2 Nc5 29. Nc1 gxf3 30. Qxg6 Nxe4 31. dxe4 Kc8 32. Qxf6 Kb7 33. Bxh6 Ka7 34. Qxf3 Ka6 35. Qe2+ Ka5 36. Qd3 c5 37. dxc6 Kb6 38. Qxd6 Ka6 39. Qd8 Ka7 40. Qf6 Kb6 41. Qxe5 Ka6 42. Ne2 Ka7 43. Qc7+ Ka6 44. Qc8+ Kb6 45. Qg4 Ka7 46. Bg7 Ka6 47. Qh4 Kb6 48. e5 Ka6 49. Qxa4+ Kb6 50. Qb4+ Kxc6 51. e6 Kc7 52. Qe1 Kb8 53. e7 Ka7 54. e8=Q Ka6 55. Qc6+ Ka7 56. Qa5+ Kb8 57. Qca8# 1-0

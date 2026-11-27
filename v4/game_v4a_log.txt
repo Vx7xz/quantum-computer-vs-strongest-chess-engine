@@ -1,0 +1,114 @@
+qiskit_runtime_service.__init__:WARNING:2026-11-27 02:31:50,240: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: chessmatch. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:31:50,241: Using instance: chessmatch, plan: open
+Quantum computer (ibm_marrakesh) (white) vs Stockfish 19 (full strength) (black)
+
+1. quantum thinking (20 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:31:57,433: Using instance: chessmatch, plan: open
+    job dc4c2slhdvas73bpfs80 on ibm_marrakesh (16 circuits, 600 shots)
+    chip named Na3 at joint shot 11 | most unanimous: e3 6x (ideal p 0.94), d4 6x (ideal p 0.94), Na3 2x (ideal p 0.79) | 50 two-qubit gates per move copy
+1. Na3  [quantum, 24.45s]
+1... e5  [stockfish, 0.5s]
+2. quantum thinking (20 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:32:22,362: Using instance: chessmatch, plan: open
+    job dc4c325s2omc738f5dh0 on ibm_marrakesh (16 circuits, 600 shots)
+    chip named Nc4 at joint shot 18 | most unanimous: Nb1 16x (ideal p 1.00), Nc4 13x (ideal p 1.00), Nb5 5x (ideal p 1.00) | 50 two-qubit gates per move copy
+2. Nc4  [quantum, 18.13s]
+2... e4  [stockfish, 0.5s]
+3. quantum thinking (23 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:32:41,757: Using instance: chessmatch, plan: open
+    job dc4c372nj2vs73djsfig on ibm_marrakesh (16 circuits, 600 shots)
+    chip named d4 at joint shot 15 | most unanimous: e3 5x (ideal p 0.94), d4 3x (ideal p 0.94), Nd6+ 0x (ideal p 0.06) | 50 two-qubit gates per move copy
+3. d4  [quantum, 20.68s]
+3... d5  [stockfish, 0.5s]
+4. quantum thinking (30 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:33:04,742: Using instance: chessmatch, plan: open
+    job dc4c3d5s2omc738f5e0g on ibm_marrakesh (16 circuits, 600 shots)
+    chip named e3 at joint shot 11 | most unanimous: Ne3 24x (ideal p 1.00), Ne5 8x (ideal p 1.00), Nd2 8x (ideal p 1.00) | 50 two-qubit gates per move copy
+4. e3  [quantum, 23.74s]
+4... dxc4  [stockfish, 0.5s]
+5. quantum thinking (28 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:33:28,539: Using instance: chessmatch, plan: open
+    job dc4c3j6q4uuc73a8j3r0 on ibm_marrakesh (16 circuits, 600 shots)
+    chip named Bd2 at joint shot 78 | most unanimous: Ne2 1x (ideal p 0.79), Bd2 1x (ideal p 0.79), Nh3 0x (ideal p 0.03) | 50 two-qubit gates per move copy
+5. Bd2  [quantum, 21.47s]
+5... Be6  [stockfish, 0.5s]
+6. quantum thinking (31 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:33:50,947: Using instance: chessmatch, plan: open
+    job dc4c3oeq4uuc73a8j480 on ibm_marrakesh (16 circuits, 600 shots)
+    no joint shot named exactly one move (600 read); asking the chip again
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:34:12,300: Using instance: chessmatch, plan: open
+    job dc4c3tmq4uuc73a8j4f0 on ibm_marrakesh (16 circuits, 600 shots)
+    chip named Ba5 at joint shot 986 | most unanimous: Ba5 1x (ideal p 0.64), Bb4 0x (ideal p 0.00), Bc3 0x (ideal p 0.64) | 50 two-qubit gates per move copy
+6. Ba5  [quantum, 44.31s]
+6... Nf6  [stockfish, 0.5s]
+7. quantum thinking (35 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:34:37,090: Using instance: chessmatch, plan: open
+    job dc4c44inj2vs73djsh2g on ibm_marrakesh (16 circuits, 600 shots)
+    chip named Ne2 at joint shot 109 | most unanimous: Ne2 1x (ideal p 0.79), Be2 1x (ideal p 0.79), Bxc7 0x (ideal p 0.00) | 50 two-qubit gates per move copy
+7. Ne2  [quantum, 34.71s]
+7... Bd6  [stockfish, 0.5s]
+8. quantum thinking (30 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:35:10,886: Using instance: chessmatch, plan: open
+    job dc4c4cds2omc738f5fdg on ibm_marrakesh (16 circuits, 600 shots)
+    chip named Nc3 at joint shot 34 | most unanimous: Nc3 1x (ideal p 0.64), Bxc7 0x (ideal p 0.00), Bb6 0x (ideal p 0.00) | 50 two-qubit gates per move copy
+8. Nc3  [quantum, 23.02s]
+8... b6  [stockfish, 0.5s]
+9. quantum thinking (35 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:35:35,428: Using instance: chessmatch, plan: open
+    job dc4c4iinj2vs73djshmg on ibm_marrakesh (16 circuits, 600 shots)
+    chip named Bxb6 at joint shot 63 | most unanimous: Bxb6 2x (ideal p 0.75), Be2 1x (ideal p 0.79), Bb4 0x (ideal p 0.00) | 50 two-qubit gates per move copy
+9. Bxb6  [quantum, 23.5s]
+9... axb6  [stockfish, 0.5s]
+10. quantum thinking (33 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:35:59,102: Using instance: chessmatch, plan: open
+    job dc4c4ols2omc738f5g7g on ibm_marrakesh (16 circuits, 600 shots)
+    no joint shot named exactly one move (600 read); asking the chip again
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:36:21,733: Using instance: chessmatch, plan: open
+    job dc4c4u5hdvas73bpfvf0 on ibm_marrakesh (16 circuits, 600 shots)
+    chip named Be2 at joint shot 1095 | most unanimous: Be2 1x (ideal p 0.79), Nd5 0x (ideal p 0.00), Nb5 0x (ideal p 0.64) | 50 two-qubit gates per move copy
+10. Be2  [quantum, 44.78s]
+10... Ra5  [stockfish, 0.5s]
+11. quantum thinking (33 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:36:43,978: Using instance: chessmatch, plan: open
+    job dc4c53eq4uuc73a8j6rg on ibm_marrakesh (16 circuits, 600 shots)
+    chip named O-O at joint shot 3 | most unanimous: O-O 17x (ideal p 0.99), Kd2 1x (ideal p 0.64), Nd5 0x (ideal p 0.00) | 50 two-qubit gates per move copy
+11. O-O  [quantum, 26.7s]
+11... c6  [stockfish, 0.5s]
+12. quantum thinking (30 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:37:10,683: Using instance: chessmatch, plan: open
+    job dc4c5adhdvas73bpg0l0 on ibm_marrakesh (16 circuits, 600 shots)
+    chip named h4 at joint shot 334 | most unanimous: Qd2 1x (ideal p 0.64), Rc1 1x (ideal p 0.64), h4 1x (ideal p 0.73) | 50 two-qubit gates per move copy
+12. h4  [quantum, 21.89s]
+12... Bc7  [stockfish, 0.5s]
+13. quantum thinking (29 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:37:32,714: Using instance: chessmatch, plan: open
+    job dc4c5g5s2omc738f5iig on ibm_marrakesh (16 circuits, 600 shots)
+    no joint shot named exactly one move (600 read); asking the chip again
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:37:55,770: Using instance: chessmatch, plan: open
+    job dc4c5ldhdvas73bpg1cg on ibm_marrakesh (16 circuits, 600 shots)
+    chip named Kh1 at joint shot 702 | most unanimous: Qc1 2x (ideal p 0.64), Kh1 1x (ideal p 0.64), Nd5 0x (ideal p 0.00) | 50 two-qubit gates per move copy
+13. Kh1  [quantum, 43.09s]
+13... Nd5  [stockfish, 0.5s]
+14. quantum thinking (29 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:38:16,439: Using instance: chessmatch, plan: open
+    job dc4c5qthdvas73bpg1j0 on ibm_marrakesh (16 circuits, 600 shots)
+    chip named Nb1 at joint shot 38 | most unanimous: Nb1 13x (ideal p 1.00), Bxc4 1x (ideal p 0.79), Kg1 1x (ideal p 0.64) | 50 two-qubit gates per move copy
+14. Nb1  [quantum, 23.37s]
+14... Qxh4+  [stockfish, 0.01s]
+15. quantum thinking (1 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:38:33,721: Using instance: chessmatch, plan: open
+    job dc4c5ulhdvas73bpg1p0 on ibm_marrakesh (16 circuits, 600 shots)
+    chip named Kg1 at joint shot 2 | most unanimous: Kg1 171x (ideal p 1.00) | 50 two-qubit gates per move copy
+15. Kg1  [quantum, 11.42s]
+15... Qh2#  [stockfish, 0.0s]
+
+. n . . k . . r
+. . b . . p p p
+. p p . b . . .
+r . . n . . . .
+. . p P p . . .
+. . . . P . . .
+P P P . B P P q
+R N . Q . R K .
+
+Result 0-1 (CHECKMATE)

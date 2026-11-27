@@ -1,0 +1,5 @@
+stockfish/
+__pycache__/
+*.pyc
+dry_run.*
+my_game.*

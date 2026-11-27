@@ -1,0 +1,44 @@
+game 0: 32 plies, 31 positions
+game 1: 50 plies, 56 positions
+game 2: 48 plies, 80 positions
+game 3: 28 plies, 94 positions
+game 4: 36 plies, 112 positions
+game 5: 56 plies, 140 positions
+game 6: 40 plies, 160 positions
+game 7: 40 plies, 180 positions
+game 8: 24 plies, 192 positions
+game 9: 54 plies, 219 positions
+game 10: 38 plies, 238 positions
+game 11: 44 plies, 260 positions
+game 12: 50 plies, 285 positions
+game 13: 62 plies, 316 positions
+game 14: 36 plies, 334 positions
+game 15: 34 plies, 351 positions
+game 16: 22 plies, 362 positions
+game 17: 48 plies, 386 positions
+game 18: 30 plies, 401 positions
+game 19: 70 plies, 436 positions
+game 20: 70 plies, 471 positions
+game 21: 30 plies, 486 positions
+game 22: 62 plies, 517 positions
+game 23: 58 plies, 546 positions
+game 24: 20 plies, 556 positions
+game 25: 26 plies, 569 positions
+game 26: 74 plies, 606 positions
+game 27: 34 plies, 623 positions
+game 28: 14 plies, 630 positions
+game 29: 32 plies, 646 positions
+scored 0/646
+scored 50/646
+scored 100/646
+scored 150/646
+scored 200/646
+scored 250/646
+scored 300/646
+scored 350/646
+scored 400/646
+scored 450/646
+scored 500/646
+scored 550/646
+scored 600/646
+saved 646 positions

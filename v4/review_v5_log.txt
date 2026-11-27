@@ -1,0 +1,115 @@
+accuracy {'quantum': 99.6, 'stockfish': 99.4}
+counts {'quantum': {'excellent': 29, 'best': 9, 'inaccuracy': 10, 'mistake': 9}, 'stockfish': {'inaccuracy': 15, 'excellent': 17, 'best': 9, 'mistake': 9, 'blunder': 2, 'forced': 4}}
+  0 quantum   d4       excellent  loss 0.000  eval   +9.7  best e4
+  1 stockfish f6       inaccuracy loss 0.005  eval  +10.3  best h5
+  2 quantum   d5       excellent  loss 0.001  eval  +10.1  best e4
+  3 stockfish f5       excellent  loss 0.003  eval  +10.5  best e5
+  4 quantum   Na3      excellent  loss 0.001  eval  +10.3  best h4
+  5 stockfish f4       excellent  loss 0.002  eval  +10.6  best e5
+  6 quantum   Bxf4     best       loss 0.000  eval  +10.7  best Bxf4
+  7 stockfish d6       excellent  loss 0.001  eval  +10.9  best Nf6
+  8 quantum   e4       best       loss 0.000  eval  +10.8  best e4
+  9 stockfish a5       excellent  loss 0.002  eval  +11.1  best Nf6
+ 10 quantum   Qh5+     excellent  loss 0.003  eval  +10.7  best Bb5+
+ 11 stockfish g6       best       loss 0.000  eval  +10.7  best g6
+ 12 quantum   Qh4      inaccuracy loss 0.005  eval  +10.0  best Qd1
+ 13 stockfish e5       excellent  loss 0.002  eval  +10.2  best Bg7
+ 14 quantum   Bg5      excellent  loss 0.002  eval  +10.0  best dxe6
+ 15 stockfish h6       best       loss 0.000  eval   +9.9  best h6
+ 16 quantum   Bc1      excellent  loss 0.000  eval   +9.8  best Bb5+
+ 17 stockfish Ne7      excellent  loss 0.002  eval  +10.1  best Be7
+ 18 quantum   Bd3      excellent  loss 0.002  eval   +9.9  best Qf6
+ 19 stockfish Kd8      excellent  loss 0.000  eval   +9.8  best Nd7
+ 20 quantum   Be2      excellent  loss 0.000  eval   +9.8  best Bg5
+ 21 stockfish Ra6      excellent  loss 0.003  eval  +10.1  best Nd7
+ 22 quantum   Bxa6     best       loss 0.000  eval  +10.1  best Bxa6
+ 23 stockfish g5       inaccuracy loss 0.005  eval  +10.9  best Nxa6
+ 24 quantum   Qg3      inaccuracy loss 0.005  eval  +10.2  best Bxg5
+ 25 stockfish Rg8      inaccuracy loss 0.005  eval  +10.9  best Nxa6
+ 26 quantum   Bc4      excellent  loss 0.001  eval  +10.8  best Bb5
+ 27 stockfish Ng6      excellent  loss 0.001  eval  +10.9  best Nd7
+ 28 quantum   Bd2      excellent  loss 0.002  eval  +10.6  best h4
+ 29 stockfish a4       inaccuracy loss 0.004  eval  +11.1  best Nd7
+ 30 quantum   Ne2      excellent  loss 0.002  eval  +10.8  best Bb5
+ 31 stockfish Nh4      excellent  loss 0.001  eval  +11.0  best Nd7
+ 32 quantum   O-O      inaccuracy loss 0.004  eval  +10.4  best Kd1
+ 33 stockfish b5       mistake    loss 0.011  eval  +12.5  best Be7
+ 34 quantum   Nxb5     best       loss 0.000  eval  +12.8  best Nxb5
+ 35 stockfish Nf3+     blunder    loss 0.006  eval  +15.9  best Nd7
+ 36 quantum   gxf3     mistake    loss 0.004  eval  +13.7  best Qxf3
+ 37 stockfish Ba6      inaccuracy loss 0.002  eval  +14.5  best Rg7
+ 38 quantum   Na3      excellent  loss 0.001  eval  +14.1  best f4
+ 39 stockfish g4       inaccuracy loss 0.001  eval  +14.9  best Bc8
+ 40 quantum   Bd3      excellent  loss 0.001  eval  +14.5  best fxg4
+ 41 stockfish Bxd3     excellent  loss 0.001  eval  +14.9  best h5
+ 42 quantum   cxd3     best       loss 0.000  eval  +15.2  best cxd3
+ 43 stockfish Kd7      mistake    loss 0.001  eval  +16.3  best Nd7
+ 44 quantum   Nc1      mistake    loss 0.003  eval  +14.1  best f4
+ 45 stockfish Rg6      mistake    loss 0.002  eval  +15.2  best h5
+ 46 quantum   Ne2      excellent  loss 0.000  eval  +15.2  best fxg4
+ 47 stockfish Bg7      excellent  loss 0.001  eval  +15.6  best Be7
+ 48 quantum   Nc1      mistake    loss 0.002  eval  +14.1  best fxg4
+ 49 stockfish Bh8      mistake    loss 0.002  eval  +15.4  best h5
+ 50 quantum   Ne2      excellent  loss 0.001  eval  +14.9  best fxg4
+ 51 stockfish Na6      inaccuracy loss 0.001  eval  +15.6  best h5
+ 52 quantum   Nc1      mistake    loss 0.002  eval  +14.1  best fxg4
+ 53 stockfish Bf6      inaccuracy loss 0.001  eval  +14.7  best h5
+ 54 quantum   Ne2      excellent  loss 0.001  eval  +14.3  best fxg4
+ 55 stockfish Nc5      inaccuracy loss 0.001  eval  +15.0  best h5
+ 56 quantum   Nc1      mistake    loss 0.005  eval  +12.8  best fxg4
+ 57 stockfish gxf3     blunder    loss 0.006  eval  +16.5  best h5
+ 58 quantum   Qxg6     best       loss 0.000  eval  +16.8  best Qxg6
+ 59 stockfish Nxe4     mistake    loss 0.001  eval  +19.3  best Bg5
+ 60 quantum   dxe4     best       loss 0.000  eval     M8  best dxe4
+ 61 stockfish Kc8      mistake    loss 0.000  eval     M6  best Ke7
+ 62 quantum   Qxf6     best       loss 0.000  eval     M5  best Qxf6
+ 63 stockfish Kb7      best       loss 0.000  eval     M5  best Kb7
+ 64 quantum   Bxh6     inaccuracy loss 0.000  eval     M6  best Qd8
+ 65 stockfish Ka7      inaccuracy loss 0.000  eval     M5  best c6
+ 66 quantum   Qxf3     inaccuracy loss 0.000  eval     M6  best Be3+
+ 67 stockfish Ka6      excellent  loss 0.000  eval     M6  best Kb7
+ 68 quantum   Qe2+     excellent  loss 0.000  eval     M5  best Ne2
+ 69 stockfish Ka5      mistake    loss 0.000  eval     M1  best Kb7
+ 70 quantum   Qd3      mistake    loss 0.000  eval     M5  best Qb5#
+ 71 stockfish c5       mistake    loss 0.000  eval     M1  best Kb6
+ 72 quantum   dxc6     mistake    loss 0.000  eval     M3  best Qb5#
+ 73 stockfish Kb6      best       loss 0.000  eval     M3  best Kb6
+ 74 quantum   Qxd6     excellent  loss 0.000  eval     M3  best Qb5+
+ 75 stockfish Ka6      inaccuracy loss 0.000  eval     M2  best Ka5
+ 76 quantum   Qd8      excellent  loss 0.000  eval     M2  best Qb4
+ 77 stockfish Ka7      forced     loss 0.000  eval     M2  best Ka7
+ 78 quantum   Qf6      mistake    loss 0.000  eval     M4  best Be3+
+ 79 stockfish Kb6      best       loss 0.000  eval     M4  best Kb6
+ 80 quantum   Qxe5     excellent  loss 0.000  eval     M3  best Qd6
+ 81 stockfish Ka6      inaccuracy loss 0.000  eval     M2  best Kxc6
+ 82 quantum   Ne2      inaccuracy loss 0.000  eval     M3  best Qb5+
+ 83 stockfish Ka7      inaccuracy loss 0.000  eval     M2  best Kb6
+ 84 quantum   Qc7+     excellent  loss 0.000  eval     M2  best Be3+
+ 85 stockfish Ka6      best       loss 0.000  eval     M2  best Ka6
+ 86 quantum   Qc8+     inaccuracy loss 0.000  eval     M3  best Qb8
+ 87 stockfish Kb6      inaccuracy loss 0.000  eval     M2  best Ka5
+ 88 quantum   Qg4      inaccuracy loss 0.000  eval     M3  best Qb7+
+ 89 stockfish Ka7      excellent  loss 0.000  eval     M3  best Kxc6
+ 90 quantum   Bg7      excellent  loss 0.000  eval     M3  best Qg7+
+ 91 stockfish Ka6      excellent  loss 0.000  eval     M3  best Kb6
+ 92 quantum   Qh4      inaccuracy loss 0.000  eval     M4  best Qd7
+ 93 stockfish Kb6      best       loss 0.000  eval     M4  best Kb6
+ 94 quantum   e5       excellent  loss 0.000  eval     M4  best Qe7
+ 95 stockfish Ka6      mistake    loss 0.000  eval     M2  best Kxc6
+ 96 quantum   Qxa4+    inaccuracy loss 0.000  eval     M3  best Qb4
+ 97 stockfish Kb6      forced     loss 0.000  eval     M3  best Kb6
+ 98 quantum   Qb4+     excellent  loss 0.000  eval     M2  best Qb5+
+ 99 stockfish Kxc6     best       loss 0.000  eval     M2  best Kxc6
+100 quantum   e6       excellent  loss 0.000  eval     M2  best Rfd1
+101 stockfish Kc7      excellent  loss 0.000  eval     M2  best Kd5
+102 quantum   Qe1      mistake    loss 0.000  eval     M5  best Rfc1+
+103 stockfish Kb8      inaccuracy loss 0.000  eval     M4  best Kd6
+104 quantum   e7       excellent  loss 0.000  eval     M3  best Rc1
+105 stockfish Ka7      excellent  loss 0.000  eval     M3  best Kb7
+106 quantum   e8=Q     best       loss 0.000  eval     M2  best e8=Q
+107 stockfish Ka6      best       loss 0.000  eval     M2  best Ka6
+108 quantum   Qc6+     excellent  loss 0.000  eval     M2  best Qb5+
+109 stockfish Ka7      forced     loss 0.000  eval     M2  best Ka7
+110 quantum   Qa5+     excellent  loss 0.000  eval     M1  best Qb5
+111 stockfish Kb8      forced     loss 0.000  eval     M1  best Kb8
+112 quantum   Qca8#    excellent  loss 0.000  eval     M0  best Qab6#

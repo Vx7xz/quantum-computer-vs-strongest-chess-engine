@@ -1,0 +1,22 @@
+{
+ "safe_pawn": 0.23,
+ "safe_piece": 0.425,
+ "cap1_safe": 0.166,
+ "cap1_pawn": 0.173,
+ "cap3_safe": 0.0,
+ "cap3_cheap": 0.432,
+ "cap5_safe": 0.0,
+ "cap5_cheap": 0.828,
+ "recap": 0.108,
+ "attacker": 0.295,
+ "rescue": 0.36,
+ "develop": 0.223,
+ "castle": 0.288,
+ "centre": 0.504,
+ "promo": 1.08,
+ "check": 0.029,
+ "keep1": 0.0,
+ "keep3": 0.5,
+ "no_mate_against": 0.9,
+ "mate": 1.7
+}

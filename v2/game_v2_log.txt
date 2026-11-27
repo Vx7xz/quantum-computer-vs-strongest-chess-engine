@@ -1,0 +1,81 @@
+qiskit_runtime_service.__init__:WARNING:2026-11-27 00:51:57,346: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: chessmatch. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:51:57,347: Using instance: chessmatch, plan: open
+Quantum computer (ibm_marrakesh) (white) vs Stockfish 19 (full strength) (black)
+
+1. quantum thinking
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:52:01,330: Using instance: chessmatch, plan: open
+    job dc4ak0thdvas73bpdfd0 on ibm_marrakesh (attempt 1)
+    20 legal, 0 captures, 5516 two-qubit gates, depth 14275; valid 320/512, capture hits 0, ideal P(capture) 0.00
+1. Nh3  [quantum, 10.58s]
+1... d5  [stockfish, 0.5s]
+2. quantum thinking
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:52:12,451: Using instance: chessmatch, plan: open
+    job dc4ak3eq4uuc73a8gkmg on ibm_marrakesh (attempt 1)
+    20 legal, 0 captures, 5604 two-qubit gates, depth 13921; valid 326/512, capture hits 0, ideal P(capture) 0.00
+2. Nf4  [quantum, 9.74s]
+2... e5  [stockfish, 0.5s]
+3. quantum thinking
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:52:22,845: Using instance: chessmatch, plan: open
+    job dc4ak65s2omc738f32u0 on ibm_marrakesh (attempt 1)
+    24 legal, 1 captures, 6439 two-qubit gates, depth 16345; valid 371/512, capture hits 13, ideal P(capture) 0.26
+3. Nh5  [quantum, 9.89s]
+3... g6  [stockfish, 0.5s]
+4. quantum thinking
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:52:33,158: Using instance: chessmatch, plan: open
+    job dc4ak8inj2vs73djq5i0 on ibm_marrakesh (attempt 1)
+    23 legal, 0 captures, 5667 two-qubit gates, depth 16067; valid 364/512, capture hits 0, ideal P(capture) 0.00
+4. e4  [quantum, 9.22s]
+4... gxh5  [stockfish, 0.5s]
+5. quantum thinking
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:52:43,220: Using instance: chessmatch, plan: open
+    job dc4akb6q4uuc73a8glb0 on ibm_marrakesh (attempt 1)
+    28 legal, 2 captures, 7398 two-qubit gates, depth 19158; valid 437/512, capture hits 39, ideal P(capture) 0.47
+5. Qxh5  [quantum, 9.49s]
+5... Qe7  [stockfish, 0.5s]
+6. quantum thinking
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:52:53,945: Using instance: chessmatch, plan: open
+    job dc4akdts2omc738f33jg on ibm_marrakesh (attempt 1)
+    38 legal, 4 captures, 11356 two-qubit gates, depth 29223; valid 305/512, capture hits 28, ideal P(capture) 0.47
+6. g4  [quantum, 11.41s]
+6... Nf6  [stockfish, 0.5s]
+7. quantum thinking
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:53:05,713: Using instance: chessmatch, plan: open
+    job dc4akguq4uuc73a8gls0 on ibm_marrakesh (attempt 1)
+    35 legal, 4 captures, 10405 two-qubit gates, depth 27519; valid 287/512, capture hits 36, ideal P(capture) 0.47
+7. Be2  [quantum, 10.44s]
+7... Nxh5  [stockfish, 0.5s]
+8. quantum thinking
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:53:16,022: Using instance: chessmatch, plan: open
+    job dc4akjdhdvas73bpdgp0 on ibm_marrakesh (attempt 1)
+    29 legal, 2 captures, 7201 two-qubit gates, depth 20203; valid 463/512, capture hits 32, ideal P(capture) 0.47
+8. c4  [quantum, 9.7s]
+8... Nf4  [stockfish, 0.5s]
+9. quantum thinking
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:53:26,056: Using instance: chessmatch, plan: open
+    job dc4aklts2omc738f345g on ibm_marrakesh (attempt 1)
+    24 legal, 2 captures, 6759 two-qubit gates, depth 16530; valid 400/512, capture hits 55, ideal P(capture) 0.47
+9. Bd3  [quantum, 9.29s]
+9... Nxd3+  [stockfish, 0.5s]
+10. quantum thinking
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:53:34,864: Using instance: chessmatch, plan: open
+    job dc4aknthdvas73bpdh60 on ibm_marrakesh (attempt 1)
+    3 legal, 0 captures, 1363 two-qubit gates, depth 3431; valid 387/512, capture hits 0, ideal P(capture) 0.00
+10. Kf1  [quantum, 7.95s]
+10... Qf6  [stockfish, 0.5s]
+11. quantum thinking
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:53:44,150: Using instance: chessmatch, plan: open
+    job dc4akqanj2vs73djq70g on ibm_marrakesh (attempt 1)
+    18 legal, 2 captures, 5375 two-qubit gates, depth 13810; valid 299/512, capture hits 32, ideal P(capture) 0.47
+11. b4  [quantum, 9.0s]
+11... Qxf2#  [stockfish, 0.0s]
+
+r n b . k b . r
+p p p . . p . p
+. . . . . . . .
+. . . p p . . .
+. P P . P . P .
+. . . n . . . .
+P . . P . q . P
+R N B . . K . R
+
+Result 0-1 (CHECKMATE)

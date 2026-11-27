@@ -1,0 +1,147 @@
+qiskit_runtime_service.__init__:WARNING:2026-11-27 01:55:48,779: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: chessmatch. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:55:48,779: Using instance: chessmatch, plan: open
+Quantum computer (ibm_marrakesh) (white) vs Stockfish 19 (full strength) (black)
+
+1. quantum thinking (20 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:55:52,098: Using instance: chessmatch, plan: open
+    job dc4bi0ls2omc738f4i60 on ibm_marrakesh (8 circuits, attempt 1)
+    Nf3 979/1536 (ideal 0.61), Nc3 944/1536 (ideal 0.61), e4 938/1536 (ideal 0.59) | 613 two-qubit gates | matches ideal top: True
+1. Nf3  [quantum, 19.42s]
+1... d5  [stockfish, 0.5s]
+2. quantum thinking (22 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:56:12,191: Using instance: chessmatch, plan: open
+    job dc4bi3ls2omc738f4i9g on ibm_marrakesh (8 circuits, attempt 1)
+    d4 908/1536 (ideal 0.59), Nc3 893/1536 (ideal 0.61), e3 889/1536 (ideal 0.49) | 850 two-qubit gates | matches ideal top: False
+2. d4  [quantum, 11.84s]
+2... Nf6  [stockfish, 0.5s]
+3. quantum thinking (29 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:56:25,110: Using instance: chessmatch, plan: open
+    job dc4bi8qnj2vs73djrkcg on ibm_marrakesh (8 circuits, attempt 1)
+    Nc3 949/1536 (ideal 0.61), Bd2 930/1536 (ideal 0.61), Bf4 927/1536 (ideal 0.61) | 1357 two-qubit gates | matches ideal top: True
+3. Nc3  [quantum, 19.83s]
+3... c5  [stockfish, 0.5s]
+4. quantum thinking (31 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:56:45,514: Using instance: chessmatch, plan: open
+    job dc4bidts2omc738f4in0 on ibm_marrakesh (8 circuits, attempt 1)
+    dxc5 1027/1536 (ideal 0.75), Bg5 972/1536 (ideal 0.61), Be3 900/1536 (ideal 0.61) | 1557 two-qubit gates | matches ideal top: True
+4. dxc5  [quantum, 19.34s]
+4... Nc6  [stockfish, 0.5s]
+5. quantum thinking (33 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:57:05,597: Using instance: chessmatch, plan: open
+    job dc4bijeq4uuc73a8i6ug on ibm_marrakesh (12 circuits, attempt 1)
+    Be3 942/1536 (ideal 0.61), Bg5 933/1536 (ideal 0.61), Bd2 850/1536 (ideal 0.61) | 1750 two-qubit gates | matches ideal top: True
+5. Be3  [quantum, 23.13s]
+5... e5  [stockfish, 0.5s]
+6. quantum thinking (35 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:57:29,547: Using instance: chessmatch, plan: open
+    job dc4bip6q4uuc73a8i790 on ibm_marrakesh (12 circuits, attempt 1)
+    Ng5 756/1536 (ideal 0.42), Bd2 756/1536 (ideal 0.42), b3 748/1536 (ideal 0.42) | 1972 two-qubit gates | matches ideal top: True
+6. Ng5  [quantum, 22.86s]
+6... d4  [stockfish, 0.5s]
+7. quantum thinking (34 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:57:52,716: Using instance: chessmatch, plan: open
+    job dc4bisls2omc738f4jfg on ibm_marrakesh (12 circuits, attempt 1)
+    Bd2 960/1536 (ideal 0.79), Nb5 879/1536 (ideal 0.79), Nf3 755/1536 (ideal 0.42) | 1839 two-qubit gates | matches ideal top: True
+7. Bd2  [quantum, 12.72s]
+7... dxc3  [stockfish, 0.5s]
+8. quantum thinking (28 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:58:05,347: Using instance: chessmatch, plan: open
+    job dc4bj05hdvas73bpf1r0 on ibm_marrakesh (8 circuits, attempt 1)
+    Bxc3 1228/1536 (ideal 0.93), bxc3 1208/1536 (ideal 0.93), Be3 994/1536 (ideal 0.79) | 1307 two-qubit gates | matches ideal top: True
+8. Bxc3  [quantum, 12.72s]
+8... Qe7  [stockfish, 0.5s]
+9. quantum thinking (36 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:58:19,332: Using instance: chessmatch, plan: open
+    job dc4bj4thdvas73bpf250 on ibm_marrakesh (12 circuits, attempt 1)
+    Nf3 778/1536 (ideal 0.42), b3 773/1536 (ideal 0.42), e3 772/1536 (ideal 0.49) | 1917 two-qubit gates | matches ideal top: False
+9. Nf3  [quantum, 19.31s]
+9... Ne4  [stockfish, 0.5s]
+10. quantum thinking (32 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:58:38,878: Using instance: chessmatch, plan: open
+    job dc4bj96q4uuc73a8i82g on ibm_marrakesh (8 circuits, attempt 1)
+    e3 795/1536 (ideal 0.49), b3 726/1536 (ideal 0.42), Qd3 595/1536 (ideal 0.19) | 1897 two-qubit gates | matches ideal top: True
+10. e3  [quantum, 15.64s]
+10... Nxc3  [stockfish, 0.5s]
+11. quantum thinking (35 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:58:55,400: Using instance: chessmatch, plan: open
+    job dc4bjcts2omc738f4kag on ibm_marrakesh (12 circuits, attempt 1)
+    bxc3 1187/1536 (ideal 0.92), Qd2 1113/1536 (ideal 0.93), Qd3 1111/1536 (ideal 0.93) | 1958 two-qubit gates | matches ideal top: False
+11. bxc3  [quantum, 15.57s]
+11... Qxc5  [stockfish, 0.5s]
+12. quantum thinking (34 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:59:11,373: Using instance: chessmatch, plan: open
+    job dc4bjgthdvas73bpf2mg on ibm_marrakesh (12 circuits, attempt 1)
+    Be2 960/1536 (ideal 0.61), Qb1 813/1536 (ideal 0.42), Bd3 803/1536 (ideal 0.61) | 1945 two-qubit gates | matches ideal top: True
+12. Be2  [quantum, 13.85s]
+12... Qxc3+  [stockfish, 0.5s]
+13. quantum thinking (3 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:59:23,822: Using instance: chessmatch, plan: open
+    job dc4bjj6q4uuc73a8i8fg on ibm_marrakesh (4 circuits, attempt 1)
+    Kf1 401/1536 (ideal 0.19), Qd2 260/1536 (ideal 0.00), Nd2 157/1536 (ideal 0.00) | 139 two-qubit gates | matches ideal top: True
+13. Kf1  [quantum, 10.94s]
+13... Be7  [stockfish, 0.5s]
+14. quantum thinking (32 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:59:36,951: Using instance: chessmatch, plan: open
+    job dc4bjnqnj2vs73djrmhg on ibm_marrakesh (8 circuits, attempt 1)
+    Rc1 1082/1536 (ideal 0.87), Rb1 1053/1536 (ideal 0.87), e4 826/1536 (ideal 0.49) | 1923 two-qubit gates | matches ideal top: True
+14. Rc1  [quantum, 15.93s]
+14... O-O  [stockfish, 0.5s]
+15. quantum thinking (30 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 01:59:53,221: Using instance: chessmatch, plan: open
+    job dc4bjs6q4uuc73a8i8rg on ibm_marrakesh (8 circuits, attempt 1)
+    Qd5 819/1536 (ideal 0.42), e4 804/1536 (ideal 0.49), Rg1 755/1536 (ideal 0.42) | 1722 two-qubit gates | matches ideal top: False
+15. Qd5  [quantum, 16.5s]
+15... Be6  [stockfish, 0.5s]
+16. quantum thinking (41 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:00:11,192: Using instance: chessmatch, plan: open
+    job dc4bk0ls2omc738f4l60 on ibm_marrakesh (12 circuits, attempt 1)
+    Qe4 1127/1536 (ideal 0.93), Qd1 1086/1536 (ideal 0.93), Qb5 1006/1536 (ideal 0.93) | 2588 two-qubit gates | matches ideal top: True
+16. Qe4  [quantum, 18.81s]
+16... f5  [stockfish, 0.5s]
+17. quantum thinking (36 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:00:30,201: Using instance: chessmatch, plan: open
+    job dc4bk4mq4uuc73a8i970 on ibm_marrakesh (12 circuits, attempt 1)
+    Qa4 996/1536 (ideal 0.93), Rb1 812/1536 (ideal 0.42), Bb5 806/1536 (ideal 0.42) | 2188 two-qubit gates | matches ideal top: True
+17. Qa4  [quantum, 14.53s]
+17... a6  [stockfish, 0.5s]
+18. quantum thinking (37 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:00:45,383: Using instance: chessmatch, plan: open
+    job dc4bk9mq4uuc73a8i9f0 on ibm_marrakesh (12 circuits, attempt 1)
+    Rg1 825/1536 (ideal 0.42), Rd1 778/1536 (ideal 0.42), Rb1 755/1536 (ideal 0.42) | 2353 two-qubit gates | matches ideal top: True
+18. Rg1  [quantum, 19.7s]
+18... b5  [stockfish, 0.5s]
+19. quantum thinking (33 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:01:05,394: Using instance: chessmatch, plan: open
+    job dc4bkdthdvas73bpf42g on ibm_marrakesh (12 circuits, attempt 1)
+    Rb1 773/1536 (ideal 0.42), Rh1 750/1536 (ideal 0.42), Rd1 682/1536 (ideal 0.42) | 2116 two-qubit gates | matches ideal top: True
+19. Rb1  [quantum, 16.95s]
+19... bxa4  [stockfish, 0.5s]
+20. quantum thinking (29 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:01:22,275: Using instance: chessmatch, plan: open
+    job dc4bkianj2vs73djrnkg on ibm_marrakesh (8 circuits, attempt 1)
+    Rb6 762/1536 (ideal 0.42), Rh1 752/1536 (ideal 0.42), Rc1 752/1536 (ideal 0.42) | 1692 two-qubit gates | matches ideal top: True
+20. Rb6  [quantum, 16.43s]
+20... Rab8  [stockfish, 0.5s]
+21. quantum thinking (27 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:01:39,154: Using instance: chessmatch, plan: open
+    job dc4bkmts2omc738f4m20 on ibm_marrakesh (8 circuits, attempt 1)
+    Rb1 1045/1536 (ideal 0.87), Bxa6 1030/1536 (ideal 0.75), Rxa6 924/1536 (ideal 0.75) | 1563 two-qubit gates | matches ideal top: True
+21. Rb1  [quantum, 19.5s]
+21... Rxb1+  [stockfish, 0.01s]
+22. quantum thinking (2 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:01:57,207: Using instance: chessmatch, plan: open
+    job dc4bkplhdvas73bpf4j0 on ibm_marrakesh (4 circuits, attempt 1)
+    Ne1 503/1536 (ideal 0.00), Bd1 236/1536 (ideal 0.00) | 106 two-qubit gates | matches ideal top: True
+22. Ne1  [quantum, 10.59s]
+22... Qxe1#  [stockfish, 0.0s]
+
+. . . . . r k .
+. . . . b . p p
+p . n . b . . .
+. . . . p p . .
+p . . . . . . .
+. . . . P . . .
+P . P . B P P P
+. r . . q K R .
+
+Result 0-1 (CHECKMATE)

@@ -1,0 +1,19 @@
+game 0: 36 plies, 67 positions
+game 1: 60 plies, 97 positions
+game 2: 48 plies, 121 positions
+game 3: 32 plies, 137 positions
+game 4: 54 plies, 164 positions
+game 5: 54 plies, 191 positions
+game 6: 40 plies, 211 positions
+game 7: 48 plies, 235 positions
+game 8: 12 plies, 241 positions
+game 9: 30 plies, 256 positions
+game 10: 40 plies, 276 positions
+game 11: 46 plies, 299 positions
+scored 0/299
+scored 50/299
+scored 100/299
+scored 150/299
+scored 200/299
+scored 250/299
+saved 299 positions

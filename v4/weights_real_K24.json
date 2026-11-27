@@ -1,0 +1,19 @@
+{
+ "safe": 3.15,
+ "cap1_safe": 3.05,
+ "cap1_pawn": 3.2,
+ "cap3_safe": -3.15,
+ "cap3_cheap": 3.1,
+ "cap5_safe": -0.1,
+ "cap5_cheap": 2.95,
+ "recap": -0.05,
+ "attacker": 0.2,
+ "rescue": 0.0,
+ "develop": 0.0,
+ "castle": 0.0,
+ "centre": 0.0,
+ "edge": 0.0,
+ "early": 0.0,
+ "promo": 1.5,
+ "check": 0.0
+}

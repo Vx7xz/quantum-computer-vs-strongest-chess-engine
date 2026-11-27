@@ -1,0 +1,6819 @@
+{
+ "white": "Quantum computer (ibm_marrakesh)",
+ "black": "Stockfish 19 (full strength)",
+ "backend": "ibm_marrakesh",
+ "date": "2026-11-27",
+ "brain": "v3",
+ "shots": 1536,
+ "stockfish_think_s": 0.5,
+ "plies": [
+  {
+   "fen_before": "rnbqkbnr/pppppppp/8/8/8/8/PPPPPPPP/RNBQKBNR w KQkq - 0 1",
+   "t_start": 1795732932.9200175,
+   "job": "dc4bbkmq4uuc73a8huv0",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 140,
+   "twoq": 501,
+   "depth": 201,
+   "chosen_index": 2,
+   "legal": [
+    {
+     "san": "Nh3",
+     "uci": "g1h3",
+     "count": 354,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "uci": "g1f3",
+     "count": 560,
+     "ideal_p": 0.25820972888229027,
+     "points": 3.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "uci": "b1c3",
+     "count": 724,
+     "ideal_p": 0.25820972888229027,
+     "points": 3.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Na3",
+     "uci": "b1a3",
+     "count": 443,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "count": 697,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "count": 327,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f3",
+     "uci": "f2f3",
+     "count": 477,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 509,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 394,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 523,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "count": 439,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "count": 371,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "count": 409,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "count": 345,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f2f4",
+     "count": 274,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 428,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 457,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 344,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "count": 335,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "count": 267,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 1,
+   "matches_ideal": true,
+   "player": "quantum",
+   "san": "Nc3",
+   "uci": "b1c3",
+   "seconds": 26.17,
+   "fen_after": "rnbqkbnr/pppppppp/8/8/8/2N5/PPPPPPPP/R1BQKBNR b KQkq - 1 1"
+  },
+  {
+   "fen_before": "rnbqkbnr/pppppppp/8/8/8/2N5/PPPPPPPP/R1BQKBNR b KQkq - 1 1",
+   "t_start": 1795732959.0861328,
+   "player": "stockfish",
+   "san": "d5",
+   "uci": "d7d5",
+   "seconds": 0.5,
+   "fen_after": "rnbqkbnr/ppp1pppp/8/3p4/8/2N5/PPPPPPPP/R1BQKBNR w KQkq - 0 2"
+  },
+  {
+   "fen_before": "rnbqkbnr/ppp1pppp/8/3p4/8/2N5/PPPPPPPP/R1BQKBNR w KQkq - 0 2",
+   "t_start": 1795732959.591946,
+   "job": "dc4bbpeq4uuc73a8hv5g",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 154,
+   "twoq": 607,
+   "depth": 136,
+   "chosen_index": 1,
+   "legal": [
+    {
+     "san": "Nxd5",
+     "uci": "c3d5",
+     "count": 487,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "takes a pawn",
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nb5",
+     "uci": "c3b5",
+     "count": 673,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ne4",
+     "uci": "c3e4",
+     "count": 306,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Na4",
+     "uci": "c3a4",
+     "count": 396,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nb1",
+     "uci": "c3b1",
+     "count": 369,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nh3",
+     "uci": "g1h3",
+     "count": 308,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "uci": "g1f3",
+     "count": 555,
+     "ideal_p": 0.25820972888229027,
+     "points": 3.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 366,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "count": 380,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "count": 286,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f3",
+     "uci": "f2f3",
+     "count": 405,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 420,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 478,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "count": 496,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "count": 384,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "count": 308,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "count": 388,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f2f4",
+     "count": 363,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 239,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 410,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "count": 363,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "count": 268,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 6,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "Nb5",
+   "uci": "c3b5",
+   "seconds": 13.69,
+   "fen_after": "rnbqkbnr/ppp1pppp/8/1N1p4/8/8/PPPPPPPP/R1BQKBNR b KQkq - 1 2"
+  },
+  {
+   "fen_before": "rnbqkbnr/ppp1pppp/8/1N1p4/8/8/PPPPPPPP/R1BQKBNR b KQkq - 1 2",
+   "t_start": 1795732973.2834067,
+   "player": "stockfish",
+   "san": "e5",
+   "uci": "e7e5",
+   "seconds": 0.5,
+   "fen_after": "rnbqkbnr/ppp2ppp/8/1N1pp3/8/8/PPPPPPPP/R1BQKBNR w KQkq - 0 3"
+  },
+  {
+   "fen_before": "rnbqkbnr/ppp2ppp/8/1N1pp3/8/8/PPPPPPPP/R1BQKBNR w KQkq - 0 3",
+   "t_start": 1795732973.785316,
+   "job": "dc4bbtls2omc738f4big",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 175,
+   "twoq": 691,
+   "depth": 159,
+   "chosen_index": 7,
+   "legal": [
+    {
+     "san": "Nxc7+",
+     "uci": "b5c7",
+     "count": 260,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "takes a pawn",
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nxa7",
+     "uci": "b5a7",
+     "count": 256,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "takes a pawn",
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nd6+",
+     "uci": "b5d6",
+     "count": 435,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nd4",
+     "uci": "b5d4",
+     "count": 298,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "uci": "b5c3",
+     "count": 423,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Na3",
+     "uci": "b5a3",
+     "count": 306,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nh3",
+     "uci": "g1h3",
+     "count": 327,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "uci": "g1f3",
+     "count": 578,
+     "ideal_p": 0.25820972888229027,
+     "points": 3.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 429,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "count": 507,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "count": 367,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f3",
+     "uci": "f2f3",
+     "count": 315,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 458,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 477,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 368,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "count": 546,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "count": 394,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "count": 288,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "count": 212,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f2f4",
+     "count": 192,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 189,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 284,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 416,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "count": 228,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "count": 272,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 7,
+   "matches_ideal": true,
+   "player": "quantum",
+   "san": "Nf3",
+   "uci": "g1f3",
+   "seconds": 17.07,
+   "fen_after": "rnbqkbnr/ppp2ppp/8/1N1pp3/8/5N2/PPPPPPPP/R1BQKB1R b KQkq - 1 3"
+  },
+  {
+   "fen_before": "rnbqkbnr/ppp2ppp/8/1N1pp3/8/5N2/PPPPPPPP/R1BQKB1R b KQkq - 1 3",
+   "t_start": 1795732990.8569012,
+   "player": "stockfish",
+   "san": "a6",
+   "uci": "a7a6",
+   "seconds": 0.5,
+   "fen_after": "rnbqkbnr/1pp2ppp/p7/1N1pp3/8/5N2/PPPPPPPP/R1BQKB1R w KQkq - 0 4"
+  },
+  {
+   "fen_before": "rnbqkbnr/1pp2ppp/p7/1N1pp3/8/5N2/PPPPPPPP/R1BQKB1R w KQkq - 0 4",
+   "t_start": 1795732991.359394,
+   "job": "dc4bc3mq4uuc73a8hvk0",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 189,
+   "twoq": 918,
+   "depth": 222,
+   "chosen_index": 5,
+   "legal": [
+    {
+     "san": "Nxc7+",
+     "uci": "b5c7",
+     "count": 424,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "takes a pawn",
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Na7",
+     "uci": "b5a7",
+     "count": 259,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nd6+",
+     "uci": "b5d6",
+     "count": 330,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nbd4",
+     "uci": "b5d4",
+     "count": 347,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nc3",
+     "uci": "b5c3",
+     "count": 623,
+     "ideal_p": 0.39004950554687745,
+     "points": 4.5,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Na3",
+     "uci": "b5a3",
+     "count": 648,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Ng5",
+     "uci": "f3g5",
+     "count": 360,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nxe5",
+     "uci": "f3e5",
+     "count": 620,
+     "ideal_p": 0.25820972888229027,
+     "points": 3.0,
+     "facts": {
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "takes a pawn",
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Nh4",
+     "uci": "f3h4",
+     "count": 312,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Nfd4",
+     "uci": "f3d4",
+     "count": 312,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Ng1",
+     "uci": "f3g1",
+     "count": 526,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rg1",
+     "uci": "h1g1",
+     "count": 326,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 304,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "count": 402,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "count": 534,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 406,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 445,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 381,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "count": 391,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "count": 336,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "count": 329,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "count": 228,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 516,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 277,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 343,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "count": 325,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "count": 294,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 4,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "Na3",
+   "uci": "b5a3",
+   "seconds": 26.86,
+   "fen_after": "rnbqkbnr/1pp2ppp/p7/3pp3/8/N4N2/PPPPPPPP/R1BQKB1R b KQkq - 1 4"
+  },
+  {
+   "fen_before": "rnbqkbnr/1pp2ppp/p7/3pp3/8/N4N2/PPPPPPPP/R1BQKB1R b KQkq - 1 4",
+   "t_start": 1795733018.2193913,
+   "player": "stockfish",
+   "san": "e4",
+   "uci": "e5e4",
+   "seconds": 0.5,
+   "fen_after": "rnbqkbnr/1pp2ppp/p7/3p4/4p3/N4N2/PPPPPPPP/R1BQKB1R w KQkq - 0 5"
+  },
+  {
+   "fen_before": "rnbqkbnr/1pp2ppp/p7/3p4/4p3/N4N2/PPPPPPPP/R1BQKB1R w KQkq - 0 5",
+   "t_start": 1795733018.7219968,
+   "job": "dc4bceinj2vs73djrebg",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 147,
+   "twoq": 709,
+   "depth": 248,
+   "chosen_index": 1,
+   "legal": [
+    {
+     "san": "Ng5",
+     "uci": "f3g5",
+     "count": 631,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Ne5",
+     "uci": "f3e5",
+     "count": 794,
+     "ideal_p": 0.39004950554687745,
+     "points": 4.5,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nh4",
+     "uci": "f3h4",
+     "count": 373,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nd4",
+     "uci": "f3d4",
+     "count": 615,
+     "ideal_p": 0.39004950554687745,
+     "points": 4.5,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Ng1",
+     "uci": "f3g1",
+     "count": 627,
+     "ideal_p": 0.3005127698395629,
+     "points": 3.5,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nb5",
+     "uci": "a3b5",
+     "count": 247,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nc4",
+     "uci": "a3c4",
+     "count": 505,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nb1",
+     "uci": "a3b1",
+     "count": 582,
+     "ideal_p": 0.3005127698395629,
+     "points": 3.5,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Rg1",
+     "uci": "h1g1",
+     "count": 626,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 486,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "count": 433,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "count": 450,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 475,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 793,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 455,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "count": 410,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "count": 259,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "count": 163,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 446,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 240,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "count": 182,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    }
+   ],
+   "ideal_best_index": 1,
+   "matches_ideal": true,
+   "player": "quantum",
+   "san": "Ne5",
+   "uci": "f3e5",
+   "seconds": 41.06,
+   "fen_after": "rnbqkbnr/1pp2ppp/p7/3pN3/4p3/N7/PPPPPPPP/R1BQKB1R b KQkq - 1 5"
+  },
+  {
+   "fen_before": "rnbqkbnr/1pp2ppp/p7/3pN3/4p3/N7/PPPPPPPP/R1BQKB1R b KQkq - 1 5",
+   "t_start": 1795733059.7874486,
+   "player": "stockfish",
+   "san": "f6",
+   "uci": "f7f6",
+   "seconds": 0.5,
+   "fen_after": "rnbqkbnr/1pp3pp/p4p2/3pN3/4p3/N7/PPPPPPPP/R1BQKB1R w KQkq - 0 6"
+  },
+  {
+   "fen_before": "rnbqkbnr/1pp3pp/p4p2/3pN3/4p3/N7/PPPPPPPP/R1BQKB1R w KQkq - 0 6",
+   "t_start": 1795733060.2903066,
+   "job": "dc4bcjeq4uuc73a8i04g",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 182,
+   "twoq": 819,
+   "depth": 149,
+   "chosen_index": 6,
+   "legal": [
+    {
+     "san": "Nf7",
+     "uci": "e5f7",
+     "count": 268,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nd7",
+     "uci": "e5d7",
+     "count": 380,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Ng6",
+     "uci": "e5g6",
+     "count": 331,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nc6",
+     "uci": "e5c6",
+     "count": 425,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Ng4",
+     "uci": "e5g4",
+     "count": 345,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nec4",
+     "uci": "e5c4",
+     "count": 397,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nf3",
+     "uci": "e5f3",
+     "count": 822,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nd3",
+     "uci": "e5d3",
+     "count": 257,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nb5",
+     "uci": "a3b5",
+     "count": 240,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nac4",
+     "uci": "a3c4",
+     "count": 327,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nb1",
+     "uci": "a3b1",
+     "count": 537,
+     "ideal_p": 0.3005127698395629,
+     "points": 3.5,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Rg1",
+     "uci": "h1g1",
+     "count": 324,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 379,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "count": 303,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "count": 532,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f3",
+     "uci": "f2f3",
+     "count": 273,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 425,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 235,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 414,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "count": 460,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "count": 319,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "count": 227,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f2f4",
+     "count": 476,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 568,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 209,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "count": 318,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    }
+   ],
+   "ideal_best_index": 10,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "Nf3",
+   "uci": "e5f3",
+   "seconds": 18.68,
+   "fen_after": "rnbqkbnr/1pp3pp/p4p2/3p4/4p3/N4N2/PPPPPPPP/R1BQKB1R b KQkq - 1 6"
+  },
+  {
+   "fen_before": "rnbqkbnr/1pp3pp/p4p2/3p4/4p3/N4N2/PPPPPPPP/R1BQKB1R b KQkq - 1 6",
+   "t_start": 1795733078.9736836,
+   "player": "stockfish",
+   "san": "exf3",
+   "uci": "e4f3",
+   "seconds": 0.5,
+   "fen_after": "rnbqkbnr/1pp3pp/p4p2/3p4/8/N4p2/PPPPPPPP/R1BQKB1R w KQkq - 0 7"
+  },
+  {
+   "fen_before": "rnbqkbnr/1pp3pp/p4p2/3p4/8/N4p2/PPPPPPPP/R1BQKB1R w KQkq - 0 7",
+   "t_start": 1795733079.4766233,
+   "job": "dc4bcqdhdvas73bpeqjg",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 133,
+   "twoq": 512,
+   "depth": 163,
+   "chosen_index": 5,
+   "legal": [
+    {
+     "san": "Nb5",
+     "uci": "a3b5",
+     "count": 297,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nc4",
+     "uci": "a3c4",
+     "count": 375,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Nb1",
+     "uci": "a3b1",
+     "count": 592,
+     "ideal_p": 0.3005127698395629,
+     "points": 3.5,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Rg1",
+     "uci": "h1g1",
+     "count": 437,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 367,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "gxf3",
+     "uci": "g2f3",
+     "count": 754,
+     "ideal_p": 0.25820972888229027,
+     "points": 3.0,
+     "facts": {
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "takes a pawn",
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "exf3",
+     "uci": "e2f3",
+     "count": 506,
+     "ideal_p": 0.25820972888229027,
+     "points": 3.0,
+     "facts": {
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "takes a pawn",
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "count": 528,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "g3",
+     "uci": "g2g3",
+     "count": 394,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 436,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 616,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 351,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "count": 488,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "count": 391,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "g4",
+     "uci": "g2g4",
+     "count": 258,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 230,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 436,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 204,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "count": 204,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    }
+   ],
+   "ideal_best_index": 2,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "gxf3",
+   "uci": "g2f3",
+   "seconds": 25.83,
+   "fen_after": "rnbqkbnr/1pp3pp/p4p2/3p4/8/N4P2/PPPPPP1P/R1BQKB1R b KQkq - 0 7"
+  },
+  {
+   "fen_before": "rnbqkbnr/1pp3pp/p4p2/3p4/8/N4P2/PPPPPP1P/R1BQKB1R b KQkq - 0 7",
+   "t_start": 1795733105.3145802,
+   "player": "stockfish",
+   "san": "Bxa3",
+   "uci": "f8a3",
+   "seconds": 0.5,
+   "fen_after": "rnbqk1nr/1pp3pp/p4p2/3p4/8/b4P2/PPPPPP1P/R1BQKB1R w KQkq - 0 8"
+  },
+  {
+   "fen_before": "rnbqk1nr/1pp3pp/p4p2/3p4/8/b4P2/PPPPPP1P/R1BQKB1R w KQkq - 0 8",
+   "t_start": 1795733105.8180895,
+   "job": "dc4bd05s2omc738f4cq0",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 1,
+   "qubits": 112,
+   "twoq": 438,
+   "depth": 157,
+   "chosen_index": 0,
+   "legal": [
+    {
+     "san": "Rg1",
+     "uci": "h1g1",
+     "count": 709,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bh3",
+     "uci": "f1h3",
+     "count": 241,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bg2",
+     "uci": "f1g2",
+     "count": 590,
+     "ideal_p": 0.25820972888229027,
+     "points": 3.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 537,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "bxa3",
+     "uci": "b2a3",
+     "count": 679,
+     "ideal_p": 0.436486867236978,
+     "points": 5.0,
+     "facts": {
+      "v1": true,
+      "v3": true,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "takes a bishop",
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f3f4",
+     "count": 317,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "count": 223,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 397,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 383,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 537,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "count": 475,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "count": 365,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 221,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 477,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 338,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "count": 196,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    }
+   ],
+   "ideal_best_index": 4,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "Rg1",
+   "uci": "h1g1",
+   "seconds": 22.61,
+   "fen_after": "rnbqk1nr/1pp3pp/p4p2/3p4/8/b4P2/PPPPPP1P/R1BQKBR1 b Qkq - 1 8"
+  },
+  {
+   "fen_before": "rnbqk1nr/1pp3pp/p4p2/3p4/8/b4P2/PPPPPP1P/R1BQKBR1 b Qkq - 1 8",
+   "t_start": 1795733128.4335918,
+   "player": "stockfish",
+   "san": "Bf8",
+   "uci": "a3f8",
+   "seconds": 0.5,
+   "fen_after": "rnbqkbnr/1pp3pp/p4p2/3p4/8/5P2/PPPPPP1P/R1BQKBR1 w Qkq - 2 9"
+  },
+  {
+   "fen_before": "rnbqkbnr/1pp3pp/p4p2/3p4/8/5P2/PPPPPP1P/R1BQKBR1 w Qkq - 2 9",
+   "t_start": 1795733128.937762,
+   "job": "dc4bd6inj2vs73djrf20",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 161,
+   "twoq": 760,
+   "depth": 236,
+   "chosen_index": 8,
+   "legal": [
+    {
+     "san": "Rxg7",
+     "uci": "g1g7",
+     "count": 292,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "takes a pawn",
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Rg6",
+     "uci": "g1g6",
+     "count": 366,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Rg5",
+     "uci": "g1g5",
+     "count": 285,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Rg4",
+     "uci": "g1g4",
+     "count": 287,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Rg3",
+     "uci": "g1g3",
+     "count": 404,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rg2",
+     "uci": "g1g2",
+     "count": 407,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rh1",
+     "uci": "g1h1",
+     "count": 604,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bh3",
+     "uci": "f1h3",
+     "count": 337,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bg2",
+     "uci": "f1g2",
+     "count": 695,
+     "ideal_p": 0.25820972888229027,
+     "points": 3.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 581,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f3f4",
+     "count": 399,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "count": 364,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 520,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 474,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 419,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "count": 396,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "count": 214,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "count": 301,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 226,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 489,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 214,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "count": 398,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "count": 303,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 8,
+   "matches_ideal": true,
+   "player": "quantum",
+   "san": "Bg2",
+   "uci": "f1g2",
+   "seconds": 27.54,
+   "fen_after": "rnbqkbnr/1pp3pp/p4p2/3p4/8/5P2/PPPPPPBP/R1BQK1R1 b Qkq - 3 9"
+  },
+  {
+   "fen_before": "rnbqkbnr/1pp3pp/p4p2/3p4/8/5P2/PPPPPPBP/R1BQK1R1 b Qkq - 3 9",
+   "t_start": 1795733156.4795272,
+   "player": "stockfish",
+   "san": "Ra7",
+   "uci": "a8a7",
+   "seconds": 0.5,
+   "fen_after": "1nbqkbnr/rpp3pp/p4p2/3p4/8/5P2/PPPPPPBP/R1BQK1R1 w Qk - 4 10"
+  },
+  {
+   "fen_before": "1nbqkbnr/rpp3pp/p4p2/3p4/8/5P2/PPPPPPBP/R1BQK1R1 w Qk - 4 10",
+   "t_start": 1795733156.983996,
+   "job": "dc4bddds2omc738f4d6g",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 140,
+   "twoq": 530,
+   "depth": 145,
+   "chosen_index": 3,
+   "legal": [
+    {
+     "san": "Bh3",
+     "uci": "g2h3",
+     "count": 319,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bh1",
+     "uci": "g2h1",
+     "count": 337,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bf1",
+     "uci": "g2f1",
+     "count": 296,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rh1",
+     "uci": "g1h1",
+     "count": 576,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rf1",
+     "uci": "g1f1",
+     "count": 537,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Kf1",
+     "uci": "e1f1",
+     "count": 432,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 516,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f3f4",
+     "count": 456,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "count": 286,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 368,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 510,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 367,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "count": 423,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "count": 283,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "count": 423,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 243,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 418,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 138,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "count": 211,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "count": 247,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 16,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "Rh1",
+   "uci": "g1h1",
+   "seconds": 25.62,
+   "fen_after": "1nbqkbnr/rpp3pp/p4p2/3p4/8/5P2/PPPPPPBP/R1BQK2R b Qk - 5 10"
+  },
+  {
+   "fen_before": "1nbqkbnr/rpp3pp/p4p2/3p4/8/5P2/PPPPPPBP/R1BQK2R b Qk - 5 10",
+   "t_start": 1795733182.6121418,
+   "player": "stockfish",
+   "san": "c6",
+   "uci": "c7c6",
+   "seconds": 0.5,
+   "fen_after": "1nbqkbnr/rp4pp/p1p2p2/3p4/8/5P2/PPPPPPBP/R1BQK2R w Qk - 0 11"
+  },
+  {
+   "fen_before": "1nbqkbnr/rp4pp/p1p2p2/3p4/8/5P2/PPPPPPBP/R1BQK2R w Qk - 0 11",
+   "t_start": 1795733183.1162825,
+   "job": "dc4bdi2nj2vs73djrfdg",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 133,
+   "twoq": 494,
+   "depth": 142,
+   "chosen_index": 11,
+   "legal": [
+    {
+     "san": "Bh3",
+     "uci": "g2h3",
+     "count": 389,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bf1",
+     "uci": "g2f1",
+     "count": 301,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rg1",
+     "uci": "h1g1",
+     "count": 435,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rf1",
+     "uci": "h1f1",
+     "count": 404,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Kf1",
+     "uci": "e1f1",
+     "count": 385,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 574,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f3f4",
+     "count": 383,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "count": 251,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 509,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 616,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 394,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b3",
+     "uci": "b2b3",
+     "count": 695,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "count": 277,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "count": 458,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 274,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 499,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 197,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b2b4",
+     "count": 174,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "count": 254,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 15,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "b3",
+   "uci": "b2b3",
+   "seconds": 18.22,
+   "fen_after": "1nbqkbnr/rp4pp/p1p2p2/3p4/8/1P3P2/P1PPPPBP/R1BQK2R b Qk - 0 11"
+  },
+  {
+   "fen_before": "1nbqkbnr/rp4pp/p1p2p2/3p4/8/1P3P2/P1PPPPBP/R1BQK2R b Qk - 0 11",
+   "t_start": 1795733201.3437524,
+   "player": "stockfish",
+   "san": "b6",
+   "uci": "b7b6",
+   "seconds": 0.5,
+   "fen_after": "1nbqkbnr/r5pp/ppp2p2/3p4/8/1P3P2/P1PPPPBP/R1BQK2R w Qk - 0 12"
+  },
+  {
+   "fen_before": "1nbqkbnr/r5pp/ppp2p2/3p4/8/1P3P2/P1PPPPBP/R1BQK2R w Qk - 0 12",
+   "t_start": 1795733201.8489287,
+   "job": "dc4bdmanj2vs73djrfkg",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 140,
+   "twoq": 566,
+   "depth": 149,
+   "chosen_index": 2,
+   "legal": [
+    {
+     "san": "Bh3",
+     "uci": "g2h3",
+     "count": 483,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bf1",
+     "uci": "g2f1",
+     "count": 292,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rg1",
+     "uci": "h1g1",
+     "count": 629,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rf1",
+     "uci": "h1f1",
+     "count": 441,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Kf1",
+     "uci": "e1f1",
+     "count": 579,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ba3",
+     "uci": "c1a3",
+     "count": 355,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bb2",
+     "uci": "c1b2",
+     "count": 529,
+     "ideal_p": 0.25820972888229027,
+     "points": 3.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 413,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f3f4",
+     "count": 300,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b3b4",
+     "count": 364,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "count": 320,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 391,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 449,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 385,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "count": 289,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "count": 399,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 173,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 433,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 249,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "count": 240,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 6,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "Rg1",
+   "uci": "h1g1",
+   "seconds": 16.51,
+   "fen_after": "1nbqkbnr/r5pp/ppp2p2/3p4/8/1P3P2/P1PPPPBP/R1BQK1R1 b Qk - 1 12"
+  },
+  {
+   "fen_before": "1nbqkbnr/r5pp/ppp2p2/3p4/8/1P3P2/P1PPPPBP/R1BQK1R1 b Qk - 1 12",
+   "t_start": 1795733218.360246,
+   "player": "stockfish",
+   "san": "Qd6",
+   "uci": "d8d6",
+   "seconds": 0.5,
+   "fen_after": "1nb1kbnr/r5pp/pppq1p2/3p4/8/1P3P2/P1PPPPBP/R1BQK1R1 w Qk - 2 13"
+  },
+  {
+   "fen_before": "1nb1kbnr/r5pp/pppq1p2/3p4/8/1P3P2/P1PPPPBP/R1BQK1R1 w Qk - 2 13",
+   "t_start": 1795733218.864942,
+   "job": "dc4bdsdhdvas73bperrg",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 147,
+   "twoq": 602,
+   "depth": 208,
+   "chosen_index": 7,
+   "legal": [
+    {
+     "san": "Bh3",
+     "uci": "g2h3",
+     "count": 642,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bh1",
+     "uci": "g2h1",
+     "count": 410,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bf1",
+     "uci": "g2f1",
+     "count": 411,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rh1",
+     "uci": "g1h1",
+     "count": 445,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rf1",
+     "uci": "g1f1",
+     "count": 511,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Kf1",
+     "uci": "e1f1",
+     "count": 288,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ba3",
+     "uci": "c1a3",
+     "count": 283,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bb2",
+     "uci": "c1b2",
+     "count": 790,
+     "ideal_p": 0.25820972888229027,
+     "points": 3.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 491,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f3f4",
+     "count": 367,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b3b4",
+     "count": 414,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h3",
+     "uci": "h2h3",
+     "count": 195,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 420,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 528,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 418,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "count": 225,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "h4",
+     "uci": "h2h4",
+     "count": 303,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 301,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 503,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 184,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "count": 277,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 7,
+   "matches_ideal": true,
+   "player": "quantum",
+   "san": "Bb2",
+   "uci": "c1b2",
+   "seconds": 24.44,
+   "fen_after": "1nb1kbnr/r5pp/pppq1p2/3p4/8/1P3P2/PBPPPPBP/R2QK1R1 b Qk - 3 13"
+  },
+  {
+   "fen_before": "1nb1kbnr/r5pp/pppq1p2/3p4/8/1P3P2/PBPPPPBP/R2QK1R1 b Qk - 3 13",
+   "t_start": 1795733243.311172,
+   "player": "stockfish",
+   "san": "Qxh2",
+   "uci": "d6h2",
+   "seconds": 0.5,
+   "fen_after": "1nb1kbnr/r5pp/ppp2p2/3p4/8/1P3P2/PBPPPPBq/R2QK1R1 w Qk - 0 14"
+  },
+  {
+   "fen_before": "1nb1kbnr/r5pp/ppp2p2/3p4/8/1P3P2/PBPPPPBq/R2QK1R1 w Qk - 0 14",
+   "t_start": 1795733243.8163579,
+   "job": "dc4be2thdvas73bpes30",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 182,
+   "twoq": 926,
+   "depth": 178,
+   "chosen_index": 10,
+   "legal": [
+    {
+     "san": "Bh3",
+     "uci": "g2h3",
+     "count": 362,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Bh1",
+     "uci": "g2h1",
+     "count": 436,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Bf1",
+     "uci": "g2f1",
+     "count": 563,
+     "ideal_p": 0.3005127698395629,
+     "points": 3.5,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Bxf6",
+     "uci": "b2f6",
+     "count": 306,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "takes a pawn",
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Be5",
+     "uci": "b2e5",
+     "count": 306,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bd4",
+     "uci": "b2d4",
+     "count": 519,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bc3",
+     "uci": "b2c3",
+     "count": 385,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ba3",
+     "uci": "b2a3",
+     "count": 712,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bc1",
+     "uci": "b2c1",
+     "count": 507,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rh1",
+     "uci": "g1h1",
+     "count": 427,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Rf1",
+     "uci": "g1f1",
+     "count": 806,
+     "ideal_p": 0.5306381993897922,
+     "points": 6.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Kf1",
+     "uci": "e1f1",
+     "count": 446,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qc1",
+     "uci": "d1c1",
+     "count": 744,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qb1",
+     "uci": "d1b1",
+     "count": 452,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rc1",
+     "uci": "a1c1",
+     "count": 420,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 424,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f3f4",
+     "count": 433,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b3b4",
+     "count": 212,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 447,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 403,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 419,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "count": 315,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 418,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 707,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 334,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "count": 291,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 10,
+   "matches_ideal": true,
+   "player": "quantum",
+   "san": "Rf1",
+   "uci": "g1f1",
+   "seconds": 25.06,
+   "fen_after": "1nb1kbnr/r5pp/ppp2p2/3p4/8/1P3P2/PBPPPPBq/R2QKR2 b Qk - 1 14"
+  },
+  {
+   "fen_before": "1nb1kbnr/r5pp/ppp2p2/3p4/8/1P3P2/PBPPPPBq/R2QKR2 b Qk - 1 14",
+   "t_start": 1795733268.8797393,
+   "player": "stockfish",
+   "san": "Qxg2",
+   "uci": "h2g2",
+   "seconds": 0.5,
+   "fen_after": "1nb1kbnr/r5pp/ppp2p2/3p4/8/1P3P2/PBPPPPq1/R2QKR2 w Qk - 0 15"
+  },
+  {
+   "fen_before": "1nb1kbnr/r5pp/ppp2p2/3p4/8/1P3P2/PBPPPPq1/R2QKR2 w Qk - 0 15",
+   "t_start": 1795733269.3858547,
+   "job": "dc4be7mq4uuc73a8i1ug",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 154,
+   "twoq": 762,
+   "depth": 174,
+   "chosen_index": 8,
+   "legal": [
+    {
+     "san": "Bxf6",
+     "uci": "b2f6",
+     "count": 383,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "takes a pawn",
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Be5",
+     "uci": "b2e5",
+     "count": 272,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bd4",
+     "uci": "b2d4",
+     "count": 469,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bc3",
+     "uci": "b2c3",
+     "count": 505,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ba3",
+     "uci": "b2a3",
+     "count": 262,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bc1",
+     "uci": "b2c1",
+     "count": 350,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rh1",
+     "uci": "f1h1",
+     "count": 342,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Rg1",
+     "uci": "f1g1",
+     "count": 247,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Qc1",
+     "uci": "d1c1",
+     "count": 591,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qb1",
+     "uci": "d1b1",
+     "count": 568,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rc1",
+     "uci": "a1c1",
+     "count": 561,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 518,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f3f4",
+     "count": 295,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b3b4",
+     "count": 300,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 498,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 391,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 445,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "count": 251,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 242,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 450,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 216,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "count": 256,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 19,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "Qc1",
+   "uci": "d1c1",
+   "seconds": 17.37,
+   "fen_after": "1nb1kbnr/r5pp/ppp2p2/3p4/8/1P3P2/PBPPPPq1/R1Q1KR2 b Qk - 1 15"
+  },
+  {
+   "fen_before": "1nb1kbnr/r5pp/ppp2p2/3p4/8/1P3P2/PBPPPPq1/R1Q1KR2 b Qk - 1 15",
+   "t_start": 1795733286.7652307,
+   "player": "stockfish",
+   "san": "Bh3",
+   "uci": "c8h3",
+   "seconds": 0.5,
+   "fen_after": "1n2kbnr/r5pp/ppp2p2/3p4/8/1P3P1b/PBPPPPq1/R1Q1KR2 w Qk - 2 16"
+  },
+  {
+   "fen_before": "1n2kbnr/r5pp/ppp2p2/3p4/8/1P3P1b/PBPPPPq1/R1Q1KR2 w Qk - 2 16",
+   "t_start": 1795733287.271598,
+   "job": "dc4bedmq4uuc73a8i250",
+   "backend": "ibm_marrakesh",
+   "shots": 1536,
+   "circuits": 2,
+   "qubits": 147,
+   "twoq": 673,
+   "depth": 173,
+   "chosen_index": 8,
+   "legal": [
+    {
+     "san": "Bxf6",
+     "uci": "b2f6",
+     "count": 279,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": true,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "takes a pawn",
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Be5",
+     "uci": "b2e5",
+     "count": 277,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Bd4",
+     "uci": "b2d4",
+     "count": 496,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Bc3",
+     "uci": "b2c3",
+     "count": 559,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Ba3",
+     "uci": "b2a3",
+     "count": 334,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "Rh1",
+     "uci": "f1h1",
+     "count": 412,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Rg1",
+     "uci": "f1g1",
+     "count": 289,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "Kd1",
+     "uci": "e1d1",
+     "count": 421,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qd1",
+     "uci": "c1d1",
+     "count": 564,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Qb1",
+     "uci": "c1b1",
+     "count": 478,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "Rb1",
+     "uci": "a1b1",
+     "count": 504,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "f4",
+     "uci": "f3f4",
+     "count": 296,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": true,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square",
+      "piece was under attack"
+     ]
+    },
+    {
+     "san": "b4",
+     "uci": "b3b4",
+     "count": 229,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e3",
+     "uci": "e2e3",
+     "count": 483,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "d3",
+     "uci": "d2d3",
+     "count": 440,
+     "ideal_p": 0.2026789620738467,
+     "points": 2.3,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c3",
+     "uci": "c2c3",
+     "count": 427,
+     "ideal_p": 0.18041215498980245,
+     "points": 2.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "a3",
+     "uci": "a2a3",
+     "count": 226,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "e4",
+     "uci": "e2e4",
+     "count": 303,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "d4",
+     "uci": "d2d4",
+     "count": 462,
+     "ideal_p": 0.24187018078849556,
+     "points": 2.8,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    },
+    {
+     "san": "c4",
+     "uci": "c2c4",
+     "count": 205,
+     "ideal_p": 0.06120871905481365,
+     "points": 0.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": true,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands where the enemy reaches"
+     ]
+    },
+    {
+     "san": "a4",
+     "uci": "a2a4",
+     "count": 284,
+     "ideal_p": 0.11395886306832555,
+     "points": 1.0,
+     "facts": {
+      "v1": false,
+      "v3": false,
+      "v5": false,
+      "hit": false,
+      "threat": false,
+      "attacker": false
+     },
+     "words": [
+      "lands on a safe square"
+     ]
+    }
+   ],
+   "ideal_best_index": 18,
+   "matches_ideal": false,
+   "player": "quantum",
+   "san": "Qd1",
+   "uci": "c1d1",
+   "seconds": 24.93,
+   "fen_after": "1n2kbnr/r5pp/ppp2p2/3p4/8/1P3P1b/PBPPPPq1/R2QKR2 b Qk - 3 16"
+  },
+  {
+   "fen_before": "1n2kbnr/r5pp/ppp2p2/3p4/8/1P3P1b/PBPPPPq1/R2QKR2 b Qk - 3 16",
+   "t_start": 1795733312.2036793,
+   "player": "stockfish",
+   "san": "Qxf1#",
+   "uci": "g2f1",
+   "seconds": 0.0,
+   "fen_after": "1n2kbnr/r5pp/ppp2p2/3p4/8/1P3P1b/PBPPPP2/R2QKq2 w Qk - 0 17"
+  }
+ ],
+ "result": "0-1",
+ "termination": "CHECKMATE"
+}

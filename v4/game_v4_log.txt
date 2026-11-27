@@ -1,0 +1,153 @@
+qiskit_runtime_service.__init__:WARNING:2026-11-27 02:56:16,796: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: chessmatch. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:56:16,796: Using instance: chessmatch, plan: open
+Quantum computer (ibm_marrakesh) (white) vs Stockfish 19 (full strength) (black)
+
+1. quantum thinking (20 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:56:23,392: Using instance: chessmatch, plan: open
+    job dc4cebds2omc738f5t00 on ibm_marrakesh (16 circuits, 400 shots)
+    played d3 (most) | most fired: d3 0.604 (ideal p 0.53), d4 0.601 (ideal p 0.53), e4 0.563 (ideal p 0.53) | 44 two-qubit gates per move copy
+1. d3  [quantum, 20.97s]
+1... e5  [stockfish, 0.51s]
+2. quantum thinking (27 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:56:46,407: Using instance: chessmatch, plan: open
+    job dc4cehts2omc738f5tb0 on ibm_marrakesh (16 circuits, 400 shots)
+    played e4 (most) | most fired: e4 0.615 (ideal p 0.53), e3 0.581 (ideal p 0.53), Be3 0.493 (ideal p 0.43) | 44 two-qubit gates per move copy
+2. e4  [quantum, 25.21s]
+2... Nc6  [stockfish, 0.5s]
+3. quantum thinking (32 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:57:13,314: Using instance: chessmatch, plan: open
+    job dc4cemts2omc738f5tg0 on ibm_marrakesh (16 circuits, 400 shots)
+    played Ne2 (most) | most fired: Ne2 0.513 (ideal p 0.43), Nh3 0.508 (ideal p 0.43), Be2 0.494 (ideal p 0.43) | 44 two-qubit gates per move copy
+3. Ne2  [quantum, 18.42s]
+3... d5  [stockfish, 0.5s]
+4. quantum thinking (30 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:57:31,851: Using instance: chessmatch, plan: open
+    job dc4cerlhdvas73bpgclg on ibm_marrakesh (16 circuits, 400 shots)
+    played exd5 (most) | most fired: exd5 0.594 (ideal p 0.59), Bd2 0.523 (ideal p 0.43), Nbc3 0.491 (ideal p 0.43) | 44 two-qubit gates per move copy
+4. exd5  [quantum, 19.57s]
+4... Qxd5  [stockfish, 0.5s]
+5. quantum thinking (29 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:57:51,395: Using instance: chessmatch, plan: open
+    job dc4cf0anj2vs73djsv2g on ibm_marrakesh (16 circuits, 400 shots)
+    played Bd2 (most) | most fired: Bd2 0.513 (ideal p 0.43), Bg5 0.494 (ideal p 0.43), Nd2 0.489 (ideal p 0.43) | 44 two-qubit gates per move copy
+5. Bd2  [quantum, 18.35s]
+5... b6  [stockfish, 0.5s]
+6. quantum thinking (31 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:58:10,467: Using instance: chessmatch, plan: open
+    job dc4cf55s2omc738f5u60 on ibm_marrakesh (16 circuits, 400 shots)
+    played a4 (most) | most fired: a4 0.514 (ideal p 0.37), g3 0.490 (ideal p 0.37), Nbc3 0.461 (ideal p 0.43) | 44 two-qubit gates per move copy
+6. a4  [quantum, 17.71s]
+6... Bb7  [stockfish, 0.5s]
+7. quantum thinking (32 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:58:28,798: Using instance: chessmatch, plan: open
+    job dc4cf9uq4uuc73a8jkh0 on ibm_marrakesh (16 circuits, 400 shots)
+    played g4 (most) | most fired: g4 0.497 (ideal p 0.37), Nbc3 0.492 (ideal p 0.43), g3 0.475 (ideal p 0.37) | 44 two-qubit gates per move copy
+7. g4  [quantum, 18.57s]
+7... Qxh1  [stockfish, 0.5s]
+8. quantum thinking (30 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:58:47,602: Using instance: chessmatch, plan: open
+    job dc4cffinj2vs73djsvug on ibm_marrakesh (16 circuits, 400 shots)
+    played h4 (most) | most fired: h4 0.502 (ideal p 0.37), Bc3 0.498 (ideal p 0.21), h3 0.483 (ideal p 0.37) | 44 two-qubit gates per move copy
+8. h4  [quantum, 23.56s]
+8... Qf3  [stockfish, 0.5s]
+9. quantum thinking (29 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:59:11,600: Using instance: chessmatch, plan: open
+    job dc4cfo5hdvas73bpge70 on ibm_marrakesh (16 circuits, 400 shots)
+    played Ng1 (most) | most fired: Ng1 0.616 (ideal p 0.59), Nec3 0.604 (ideal p 0.59), Nc1 0.589 (ideal p 0.59) | 44 two-qubit gates per move copy
+9. Ng1  [quantum, 53.27s]
+9... Qxd1+  [stockfish, 0.5s]
+10. quantum thinking (1 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 02:59:59,921: Using instance: chessmatch, plan: open
+    job dc4cg0ds2omc738f5vp0 on ibm_marrakesh (16 circuits, 400 shots)
+    played Kxd1 (most) | most fired: Kxd1 0.902 (ideal p 0.97) | 44 two-qubit gates per move copy
+10. Kxd1  [quantum, 11.36s]
+10... Nf6  [stockfish, 0.5s]
+11. quantum thinking (32 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 03:00:17,579: Using instance: chessmatch, plan: open
+    job dc4cg56q4uuc73a8jmeg on ibm_marrakesh (16 circuits, 400 shots)
+    played Nc3 (most) | most fired: Nc3 0.516 (ideal p 0.43), Nf3 0.503 (ideal p 0.43), Be2 0.500 (ideal p 0.43) | 44 two-qubit gates per move copy
+11. Nc3  [quantum, 20.52s]
+11... Nxg4  [stockfish, 0.5s]
+12. quantum thinking (32 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 03:00:38,679: Using instance: chessmatch, plan: open
+    job dc4cga5hdvas73bpgf9g on ibm_marrakesh (16 circuits, 400 shots)
+    played Be2 (most) | most fired: Be2 0.499 (ideal p 0.43), Nge2 0.492 (ideal p 0.43), Bg2 0.480 (ideal p 0.43) | 44 two-qubit gates per move copy
+12. Be2  [quantum, 30.64s]
+12... Nxf2+  [stockfish, 0.5s]
+13. quantum thinking (2 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 03:01:04,100: Using instance: chessmatch, plan: open
+    job dc4cggdhdvas73bpgflg on ibm_marrakesh (16 circuits, 400 shots)
+    played Ke1 (most) | most fired: Ke1 0.715 (ideal p 0.59), Kc1 0.595 (ideal p 0.59) | 44 two-qubit gates per move copy
+13. Ke1  [quantum, 11.67s]
+13... Bc5  [stockfish, 0.5s]
+14. quantum thinking (29 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 03:01:21,378: Using instance: chessmatch, plan: open
+    job dc4cgl5s2omc738f6110 on ibm_marrakesh (16 circuits, 400 shots)
+    played Nf3 (most) | most fired: Nf3 0.502 (ideal p 0.43), Bg5 0.471 (ideal p 0.21), d4 0.442 (ideal p 0.28) | 44 two-qubit gates per move copy
+14. Nf3  [quantum, 21.9s]
+14... O-O-O  [stockfish, 0.5s]
+15. quantum thinking (29 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 03:01:43,859: Using instance: chessmatch, plan: open
+    job dc4cgqmq4uuc73a8jnrg on ibm_marrakesh (16 circuits, 400 shots)
+    played d4 (most) | most fired: d4 0.460 (ideal p 0.28), Bg5 0.437 (ideal p 0.21), Bd1 0.425 (ideal p 0.00) | 44 two-qubit gates per move copy
+15. d4  [quantum, 22.36s]
+15... exd4  [stockfish, 0.5s]
+16. quantum thinking (33 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 03:02:07,579: Using instance: chessmatch, plan: open
+    job dc4ch0eq4uuc73a8jo80 on ibm_marrakesh (16 circuits, 400 shots)
+    played Nb5 (most) | most fired: Nb5 0.575 (ideal p 0.59), Na2 0.571 (ideal p 0.59), Nb1 0.548 (ideal p 0.59) | 44 two-qubit gates per move copy
+16. Nb5  [quantum, 34.03s]
+16... d3  [stockfish, 0.5s]
+17. quantum thinking (35 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 03:02:42,533: Using instance: chessmatch, plan: open
+    job dc4ch95s2omc738f62bg on ibm_marrakesh (16 circuits, 400 shots)
+    played Bf1 (most) | most fired: Bf1 0.612 (ideal p 0.59), c4 0.492 (ideal p 0.37), cxd3 0.474 (ideal p 0.36) | 44 two-qubit gates per move copy
+17. Bf1  [quantum, 21.51s]
+17... Rhe8+  [stockfish, 0.5s]
+18. quantum thinking (3 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 03:02:58,467: Using instance: chessmatch, plan: open
+    job dc4chcthdvas73bpgh9g on ibm_marrakesh (16 circuits, 400 shots)
+    played Be2 (most) | most fired: Be2 0.346 (ideal p 0.06), Be3 0.235 (ideal p 0.00), Ne5 0.088 (ideal p 0.00) | 44 two-qubit gates per move copy
+18. Be2  [quantum, 12.0s]
+18... Rxe2+  [stockfish, 0.5s]
+19. quantum thinking (1 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 03:03:10,591: Using instance: chessmatch, plan: open
+    job dc4chfthdvas73bpgheg on ibm_marrakesh (16 circuits, 400 shots)
+    played Kf1 (most) | most fired: Kf1 0.593 (ideal p 0.59) | 44 two-qubit gates per move copy
+19. Kf1  [quantum, 22.35s]
+19... Ng4  [stockfish, 0.5s]
+20. quantum thinking (34 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 03:03:39,698: Using instance: chessmatch, plan: open
+    job dc4chnls2omc738f62t0 on ibm_marrakesh (16 circuits, 400 shots)
+    played Bf4 (most) | most fired: Bf4 0.618 (ideal p 0.59), Bc1 0.610 (ideal p 0.59), Bg5 0.592 (ideal p 0.59) | 44 two-qubit gates per move copy
+20. Bf4  [quantum, 20.89s]
+20... Rf2+  [stockfish, 0.5s]
+21. quantum thinking (2 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 03:03:55,082: Using instance: chessmatch, plan: open
+    job dc4chr2nj2vs73djt430 on ibm_marrakesh (16 circuits, 400 shots)
+    played Ke1 (most) | most fired: Ke1 0.689 (ideal p 0.59), Kg1 0.585 (ideal p 0.59) | 44 two-qubit gates per move copy
+21. Ke1  [quantum, 30.02s]
+21... dxc2  [stockfish, 0.5s]
+22. quantum thinking (31 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 03:04:31,077: Using instance: chessmatch, plan: open
+    job dc4ci4ds2omc738f63ag on ibm_marrakesh (16 circuits, 400 shots)
+    played Ng1 (most) | most fired: Ng1 0.575 (ideal p 0.59), Ng5 0.575 (ideal p 0.59), Bc1 0.421 (ideal p 0.21) | 44 two-qubit gates per move copy
+22. Ng1  [quantum, 26.22s]
+22... Re8+  [stockfish, 0.08s]
+23. quantum thinking (3 legal moves)
+qiskit_runtime_service.backends:WARNING:2026-11-27 03:04:52,125: Using instance: chessmatch, plan: open
+    job dc4ci9eq4uuc73a8jpr0 on ibm_marrakesh (16 circuits, 400 shots)
+    played Ne2 (most) | most fired: Ne2 0.316 (ideal p 0.06), Be5 0.191 (ideal p 0.00), Be3 0.120 (ideal p 0.00) | 44 two-qubit gates per move copy
+23. Ne2  [quantum, 18.18s]
+23... Rexe2#  [stockfish, 0.0s]
+
+. . k . . . . .
+p b p . . p p p
+. p n . . . . .
+. N b . . . . .
+P . . . . B n P
+. . . . . . . .
+. P p . r r . .
+R . . . K . . .
+
+Result 0-1 (CHECKMATE)

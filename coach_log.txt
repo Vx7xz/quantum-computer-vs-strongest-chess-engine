@@ -1,0 +1,25 @@
+qiskit_runtime_service.__init__:WARNING:2026-11-27 00:35:35,790: Instance was not set at service instantiation. Free and trial plan instances will be prioritized. Based on the following filters: (tags: None, region: us-east, eu-de), and available plans: (open), the available account instances are: chessmatch. If you need a specific instance set it explicitly either by using a saved account with a saved default instance or passing it in directly to QiskitRuntimeService(). Alternatively, pass instance='auto' or save it to your account for auto-selection without warning.
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:35:36,451: Loading instance: chessmatch, plan: open
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:35:40,166: Using instance: chessmatch, plan: open
+qiskit_runtime_service.backends:WARNING:2026-11-27 00:35:42,111: Using instance: chessmatch, plan: open
+job dc4acbqnj2vs73djpk9g submitted to ibm_fez, waiting...
+
+Backend: ibm_fez
+Black king on e8. Checking squares (true answer, 7 of 64): a4 b5 c6 d7 f7 g6 h5
+Grover iterations: 1   qubits used: 9   two-qubit gates after transpile: 473
+Random guess would hit a checking square: 11%
+Ideal quantum computer would hit:          72%
+This run hit:                              10%
+
+Measurement heat map (% of shots per square; * = true checking square, K = king)
+ 8    2    2    1    1    2K   1    1    1 
+ 7    2    2    2    1*   1    1*   2    1 
+ 6    2    1    1*   1    2    1    1*   2 
+ 5    2    1*   2    1    2    2    2    1*
+ 4    2*   2    1    1    2    1    1    1 
+ 3    2    1    1    2    2    1    2    2 
+ 2    2    2    1    1    2    1    2    1 
+ 1    2    1    2    2    2    1    2    1 
+     a    b    c    d    e    f    g    h
+
+Most measured squares: c1 e5 a6 e6 a3 a7 a5

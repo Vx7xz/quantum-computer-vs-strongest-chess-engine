@@ -1,0 +1,9 @@
+[Event "Quantum computer vs Stockfish"]
+[Site "ibm_marrakesh"]
+[Date "2026.11.27"]
+[Round "?"]
+[White "Quantum computer (ibm_marrakesh)"]
+[Black "Stockfish 19 (full strength)"]
+[Result "0-1"]
+
+1. Nh3 d5 2. Nf4 e5 3. Nh5 g6 4. e4 gxh5 5. Qxh5 Qe7 6. g4 Nf6 7. Be2 Nxh5 8. c4 Nf4 9. Bd3 Nxd3+ 10. Kf1 Qf6 11. b4 Qxf2# 0-1

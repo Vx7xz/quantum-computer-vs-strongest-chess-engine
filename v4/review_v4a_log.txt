@@ -1,0 +1,32 @@
+accuracy {'quantum': 74.9, 'stockfish': 98.5}
+counts {'quantum': {'mistake': 2, 'excellent': 4, 'inaccuracy': 5, 'blunder': 2, 'best': 1, 'forced': 1}, 'stockfish': {'best': 13, 'excellent': 2}}
+  0 quantum   Na3      mistake    loss 0.100  eval   -0.8  best e4
+  1 stockfish e5       best       loss 0.005  eval   -0.7  best e5
+  2 quantum   Nc4      excellent  loss 0.000  eval   -0.6  best e3
+  3 stockfish e4       best       loss 0.019  eval   -0.4  best e4
+  4 quantum   d4       inaccuracy loss 0.089  eval   -1.4  best d3
+  5 stockfish d5       best       loss 0.000  eval   -1.4  best d5
+  6 quantum   e3       blunder    loss 0.280  eval   -6.3  best Ne3
+  7 stockfish dxc4     best       loss 0.004  eval   -6.2  best dxc4
+  8 quantum   Bd2      excellent  loss 0.011  eval   -6.5  best Bxc4
+  9 stockfish Be6      best       loss 0.002  eval   -6.5  best Be6
+ 10 quantum   Ba5      inaccuracy loss 0.022  eval   -7.3  best b3
+ 11 stockfish Nf6      best       loss 0.002  eval   -7.2  best Nf6
+ 12 quantum   Ne2      excellent  loss 0.003  eval   -7.4  best b3
+ 13 stockfish Bd6      best       loss 0.000  eval   -7.5  best Bd6
+ 14 quantum   Nc3      mistake    loss 0.021  eval   -8.8  best Bd2
+ 15 stockfish b6       best       loss 0.003  eval   -8.6  best b6
+ 16 quantum   Bxb6     inaccuracy loss 0.012  eval   -9.5  best f3
+ 17 stockfish axb6     best       loss 0.002  eval   -9.4  best axb6
+ 18 quantum   Be2      excellent  loss 0.002  eval   -9.5  best d5
+ 19 stockfish Ra5      best       loss 0.003  eval   -9.2  best Ra5
+ 20 quantum   O-O      best       loss 0.000  eval   -9.2  best O-O
+ 21 stockfish c6       excellent  loss 0.002  eval   -9.0  best Rg5
+ 22 quantum   h4       inaccuracy loss 0.009  eval   -9.8  best f3
+ 23 stockfish Bc7      excellent  loss 0.002  eval   -9.6  best O-O
+ 24 quantum   Kh1      inaccuracy loss 0.006  eval  -10.3  best g3
+ 25 stockfish Nd5      best       loss 0.002  eval  -10.0  best Nd5
+ 26 quantum   Nb1      blunder    loss 0.025  eval     M2  best g3
+ 27 stockfish Qxh4+    best       loss 0.000  eval     M1  best Qxh4+
+ 28 quantum   Kg1      forced     loss 0.000  eval     M1  best Kg1
+ 29 stockfish Qh2#     best       loss 0.000  eval     M0  best Qh2#
